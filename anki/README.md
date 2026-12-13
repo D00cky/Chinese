@@ -4,6 +4,7 @@ The deck is built automatically from the tables in `vocabulary/`.
 
 ## Update the deck after adding words
 ```sh
+.venv/bin/python anki/make_audio.py      # native-voice MP3s for new words -> media/audio/words/
 .venv/bin/python anki/build_deck.py      # creates anki/chinese.apkg
 anki anki/chinese.apkg                   # or File → Import in Anki
 ```
@@ -52,4 +53,5 @@ Don't change your grading habits or reset cards. FSRS learns from your history.
 
 ## Phone
 Install **AnkiDroid** (Android) or **AnkiMobile** (iOS), create an AnkiWeb account, and click **Sync** in Anki on the desktop.
-The audio (`{{tts}}`) plays on the phone with the system's Chinese voice. Desktop Linux usually has no Chinese TTS voice.
+Audio is real MP3 files (voice zh-CN-XiaoxiaoNeural, made by `anki/make_audio.py`), so it plays everywhere, Linux included.
+It plays on the back of the card. Single characters with several readings (了, 地, 都, 还…) may be read with the other reading. Trust the pinyin on the card.

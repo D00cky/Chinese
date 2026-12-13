@@ -13,6 +13,7 @@ import genanki
 ROOT = Path(__file__).resolve().parent.parent
 VOCAB_DIR = ROOT / "vocabulary"
 OUT = ROOT / "anki" / "chinese.apkg"
+AUDIO_DIR = ROOT / "media" / "audio" / "words"  # made by anki/make_audio.py
 
 # Fixed IDs: never change them, or Anki will treat the deck/note type as new.
 DECK_ID = 1734100001
@@ -36,7 +37,7 @@ BACK_DETAILS = """
 <div class="meaning">{{Meaning}}</div>
 {{#Notes}}<div class="notes">{{Notes}}</div>{{/Notes}}
 <div class="lesson">Lesson {{Lesson}}</div>
-{{tts zh_CN:Hanzi}}
+{{Audio}}
 """
 
 MODEL = genanki.Model(
@@ -48,6 +49,7 @@ MODEL = genanki.Model(
         {"name": "Meaning"},
         {"name": "Lesson"},
         {"name": "Notes"},
+        {"name": "Audio"},
     ],
     templates=[
         {
@@ -65,7 +67,7 @@ MODEL = genanki.Model(
                     '<div class="hanzi">{{Hanzi}}</div>'
                     '<div class="pinyin">{{Pinyin}}</div>'
                     '<div class="lesson">Lesson {{Lesson}}</div>'
-                    "{{tts zh_CN:Hanzi}}",
+                    "{{Audio}}",
         },
     ],
     css=CSS,
@@ -92,6 +94,7 @@ def parse_table(path: Path):
 def main():
     deck = genanki.Deck(DECK_ID, "中文 Chinese")
     seen = set()
+    media = []
     for path in sorted(VOCAB_DIR.glob("*.md")):
         if path.name == "README.md":
             continue
@@ -102,16 +105,23 @@ def main():
                 continue
             seen.add(hanzi)
             lesson = row.get("lesson", "")
+            audio_file = AUDIO_DIR / f"zh_{hanzi}.mp3"
+            audio = ""
+            if audio_file.exists():
+                media.append(str(audio_file))
+                audio = f"[sound:{audio_file.name}]"
             note = genanki.Note(
                 model=MODEL,
                 fields=[hanzi, row.get("pinyin", ""), row.get("meaning", ""),
-                        lesson, row.get("notes", "")],
+                        lesson, row.get("notes", ""), audio],
                 guid=genanki.guid_for("chinese-repo", hanzi),
                 tags=[f"topic::{topic}"] + ([f"lesson::{lesson}"] if lesson else []),
             )
             deck.add_note(note)
-    genanki.Package(deck).write_to_file(OUT)
-    print(f"{len(seen)} notes ({len(seen) * 2} cards) -> {OUT.relative_to(ROOT)}")
+    pkg = genanki.Package(deck)
+    pkg.media_files = media
+    pkg.write_to_file(OUT)
+    print(f"{len(seen)} notes ({len(seen) * 2} cards), {len(media)} audio files -> {OUT.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
