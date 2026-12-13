@@ -7,6 +7,7 @@
 | Metric | Count |
 |--------|-------|
 | Lessons done | 0 / 11 |
-| Words learned | 0 |
+| Words in progress (Anki) | 10 |
+| Anki reviews | 40 |
 | Characters written | 0 |
-| Hours studied | 0 |
+| Hours studied | 0.1 |

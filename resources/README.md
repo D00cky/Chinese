@@ -1,5 +1,7 @@
 # Resources
 
+**→ [Daily routine + what to watch by stage](input-plan.md)**
+
 | Resource | Type | Use for |
 |----------|------|---------|
 | Pleco | App | Dictionary, stroke order |

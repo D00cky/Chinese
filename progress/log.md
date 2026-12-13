@@ -12,6 +12,11 @@ Newest session at the top. Template:
 
 ---
 
+## 2026-12-13: First Anki review (~3 min)
+- Did: 10 new cards (Lesson 01 words), 40 answers: 30 Again / 10 Good (normal for brand-new cards)
+- Setup: card audio (edge-tts voice) + mpv installed so audio plays on Linux
+- Next: Lesson 00 (pinyin & tones) + exercises in answers.md; Stage 1 input (see resources/input-plan.md)
+
 ## 2026-12-13: HSK 1 core vocabulary
 - Did: imported the HSK 3.0 Level 1 list (506 words, sorted by frequency) into vocabulary/hsk1.md and the Anki deck (508 notes in total)
 - Next: 10 new cards/day. Lesson 01 words come first
