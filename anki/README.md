@@ -10,6 +10,10 @@ anki anki/chinese.apkg                   # or File → Import in Anki
 ```
 Every word has a stable ID, so importing again **updates** cards and keeps your review history.
 
+The back of each card also shows the **character breakdown** (components, green = meaning, blue = sound, from `anki/data/components.json`)
+and your **mnemonic** 💡 from [`characters/mnemonics.md`](../characters/mnemonics.md). To refresh the breakdown data after adding words:
+`python3 -I anki/make_components.py <makemeahanzi dictionary.txt>` (source: github.com/skishore/makemeahanzi, LGPL-3.0).
+
 Each word creates 2 cards:
 - **Recognition**: 汉字 → pinyin + meaning (reading)
 - **Production**: meaning → 汉字 (say it out loud and write it on paper before flipping)

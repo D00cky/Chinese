@@ -12,6 +12,11 @@ Newest session at the top. Template:
 
 ---
 
+## 2026-12-13: Struggling to memorize characters
+- Problem: characters don't stick
+- Did: character breakdown (components + meaning/sound) on the back of every Anki card, mnemonics file, guide [characters/how-characters-work.md](../characters/how-characters-work.md)
+- Next: read the guide; for every card you forget twice, write a mnemonic in characters/mnemonics.md
+
 ## 2026-12-13: First Anki review (~3 min)
 - Did: 10 new cards (Lesson 01 words), 40 answers: 30 Again / 10 Good (normal for brand-new cards)
 - Setup: card audio (edge-tts voice) + mpv installed so audio plays on Linux

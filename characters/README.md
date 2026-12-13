@@ -1,5 +1,7 @@
 # Characters (汉字 Hànzì)
 
+**→ [How characters work + memorization method](how-characters-work.md)** · **→ [My mnemonics](mnemonics.md)**
+
 Characters I can write from memory, with radicals and memory hooks.
 
 | Char | Pinyin | Meaning | Strokes | Radical | Memory hook | Lesson |

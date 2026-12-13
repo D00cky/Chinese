@@ -1,0 +1,6175 @@
+{
+ "你": {
+  "pinyin": "nǐ",
+  "meaning": "you",
+  "type": "ideographic",
+  "hint": "Pronoun 尔 for a person 亻",
+  "radical": "亻",
+  "components": [
+   {
+    "char": "亻",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   },
+   {
+    "char": "尔",
+    "meaning": "you",
+    "pinyin": "ěr",
+    "role": ""
+   }
+  ]
+ },
+ "好": {
+  "pinyin": "hǎo",
+  "meaning": "good",
+  "type": "ideographic",
+  "hint": "A woman 女 with a son 子",
+  "radical": "女",
+  "components": [
+   {
+    "char": "女",
+    "meaning": "woman",
+    "pinyin": "nǚ",
+    "role": ""
+   },
+   {
+    "char": "子",
+    "meaning": "son",
+    "pinyin": "zi",
+    "role": ""
+   }
+  ]
+ },
+ "我": {
+  "pinyin": "wǒ",
+  "meaning": "I",
+  "type": "ideographic",
+  "hint": "A hand 扌 holding a weapon 戈",
+  "radical": "戈",
+  "components": [
+   {
+    "char": "扌",
+    "meaning": "hand",
+    "pinyin": "shǒu",
+    "role": ""
+   },
+   {
+    "char": "戈",
+    "meaning": "spear",
+    "pinyin": "gē",
+    "role": ""
+   }
+  ]
+ },
+ "是": {
+  "pinyin": "shì",
+  "meaning": "to be",
+  "type": "ideographic",
+  "hint": "To speak 日 directly 疋",
+  "radical": "日",
+  "components": [
+   {
+    "char": "日",
+    "meaning": "sun",
+    "pinyin": "rì",
+    "role": ""
+   },
+   {
+    "char": "疋",
+    "meaning": "roll",
+    "pinyin": "pǐ",
+    "role": ""
+   }
+  ]
+ },
+ "叫": {
+  "pinyin": "jiào",
+  "meaning": "cry",
+  "type": "pictophonetic",
+  "hint": "mouth",
+  "radical": "口",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": "meaning"
+   },
+   {
+    "char": "丩",
+    "meaning": "tangle",
+    "pinyin": "jiū",
+    "role": "sound"
+   }
+  ]
+ },
+ "什": {
+  "pinyin": "shén",
+  "meaning": "what? mixed",
+  "type": "ideographic",
+  "hint": "A file of ten 十 people 亻",
+  "radical": "亻",
+  "components": [
+   {
+    "char": "亻",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   },
+   {
+    "char": "十",
+    "meaning": "ten",
+    "pinyin": "shí",
+    "role": ""
+   }
+  ]
+ },
+ "么": {
+  "pinyin": "me",
+  "meaning": "interrogative particle",
+  "type": "",
+  "hint": "",
+  "radical": "丿",
+  "components": [
+   {
+    "char": "丿",
+    "meaning": "slash",
+    "pinyin": "piě",
+    "role": ""
+   },
+   {
+    "char": "厶",
+    "meaning": "private",
+    "pinyin": "sī",
+    "role": ""
+   }
+  ]
+ },
+ "名": {
+  "pinyin": "míng",
+  "meaning": "name",
+  "type": "ideographic",
+  "hint": "A name called out 口 to hail someone at night 夕",
+  "radical": "口",
+  "components": [
+   {
+    "char": "夕",
+    "meaning": "evening",
+    "pinyin": "xī",
+    "role": ""
+   },
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": ""
+   }
+  ]
+ },
+ "字": {
+  "pinyin": "zì",
+  "meaning": "character",
+  "type": "ideographic",
+  "hint": "A child 子 in a house 宀; 子 also provides the pronunciation",
+  "radical": "子",
+  "components": [
+   {
+    "char": "宀",
+    "meaning": "roof",
+    "pinyin": "gài",
+    "role": ""
+   },
+   {
+    "char": "子",
+    "meaning": "son",
+    "pinyin": "zi",
+    "role": ""
+   }
+  ]
+ },
+ "谢": {
+  "pinyin": "xiè",
+  "meaning": "to thank",
+  "type": "pictophonetic",
+  "hint": "speech",
+  "radical": "讠",
+  "components": [
+   {
+    "char": "讠",
+    "meaning": "words",
+    "pinyin": "yán",
+    "role": "meaning"
+   },
+   {
+    "char": "射",
+    "meaning": "to shoot",
+    "pinyin": "shè",
+    "role": "sound"
+   }
+  ]
+ },
+ "不": {
+  "pinyin": "bù",
+  "meaning": "no",
+  "type": "ideographic",
+  "hint": "A bird flying toward the sky 一",
+  "radical": "一",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   }
+  ]
+ },
+ "客": {
+  "pinyin": "kè",
+  "meaning": "guest",
+  "type": "ideographic",
+  "hint": "A person 各 welcomed under one's roof 宀; 各 also provides the pronunciation",
+  "radical": "宀",
+  "components": [
+   {
+    "char": "宀",
+    "meaning": "roof",
+    "pinyin": "gài",
+    "role": ""
+   },
+   {
+    "char": "各",
+    "meaning": "individual",
+    "pinyin": "gè",
+    "role": ""
+   }
+  ]
+ },
+ "气": {
+  "pinyin": "qì",
+  "meaning": "air",
+  "type": "ideographic",
+  "hint": "A person 亻 breathing air",
+  "radical": "气",
+  "components": [
+   {
+    "char": "亻",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   }
+  ]
+ },
+ "对": {
+  "pinyin": "duì",
+  "meaning": "correct",
+  "type": "ideographic",
+  "hint": "A pair 又 of hands 寸",
+  "radical": "寸",
+  "components": [
+   {
+    "char": "又",
+    "meaning": "and",
+    "pinyin": "yòu",
+    "role": ""
+   },
+   {
+    "char": "寸",
+    "meaning": "inch",
+    "pinyin": "cùn",
+    "role": ""
+   }
+  ]
+ },
+ "起": {
+  "pinyin": "qǐ",
+  "meaning": "to begin",
+  "type": "pictophonetic",
+  "hint": "walk",
+  "radical": "走",
+  "components": [
+   {
+    "char": "走",
+    "meaning": "to walk",
+    "pinyin": "zǒu",
+    "role": "meaning"
+   },
+   {
+    "char": "己",
+    "meaning": "self",
+    "pinyin": "jǐ",
+    "role": "sound"
+   }
+  ]
+ },
+ "没": {
+  "pinyin": "méi",
+  "meaning": "not",
+  "type": "pictophonetic",
+  "hint": "water",
+  "radical": "氵",
+  "components": [
+   {
+    "char": "氵",
+    "meaning": "water",
+    "pinyin": "shuǐ",
+    "role": "meaning"
+   },
+   {
+    "char": "殳",
+    "meaning": "tool",
+    "pinyin": "shū",
+    "role": "sound"
+   }
+  ]
+ },
+ "关": {
+  "pinyin": "guān",
+  "meaning": "frontier pass",
+  "type": "",
+  "hint": "",
+  "radical": "丷",
+  "components": [
+   {
+    "char": "丷",
+    "meaning": "two drops",
+    "pinyin": "ha",
+    "role": ""
+   },
+   {
+    "char": "天",
+    "meaning": "sky",
+    "pinyin": "tiān",
+    "role": ""
+   }
+  ]
+ },
+ "系": {
+  "pinyin": "xì",
+  "meaning": "system",
+  "type": "pictophonetic",
+  "hint": "thread",
+  "radical": "糸",
+  "components": [
+   {
+    "char": "丿",
+    "meaning": "slash",
+    "pinyin": "piě",
+    "role": ""
+   },
+   {
+    "char": "糸",
+    "meaning": "silk",
+    "pinyin": "mì",
+    "role": "meaning"
+   }
+  ]
+ },
+ "再": {
+  "pinyin": "zài",
+  "meaning": "again",
+  "type": "pictographic",
+  "hint": "Two fish 冉 caught on a line 一",
+  "radical": "冂",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "冉",
+    "meaning": "tender",
+    "pinyin": "rǎn",
+    "role": ""
+   }
+  ]
+ },
+ "见": {
+  "pinyin": "jiàn",
+  "meaning": "to see",
+  "type": "ideographic",
+  "hint": "Simplified form of 見; a man 儿 with the eye 目 emphasized",
+  "radical": "见",
+  "components": [
+   {
+    "char": "冂",
+    "meaning": "border",
+    "pinyin": "jiōng",
+    "role": ""
+   },
+   {
+    "char": "儿",
+    "meaning": "son",
+    "pinyin": "ér",
+    "role": ""
+   }
+  ]
+ },
+ "吗": {
+  "pinyin": "ma",
+  "meaning": "final interrogative particle",
+  "type": "pictophonetic",
+  "hint": "mouth",
+  "radical": "口",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": "meaning"
+   },
+   {
+    "char": "马",
+    "meaning": "horse",
+    "pinyin": "mǎ",
+    "role": "sound"
+   }
+  ]
+ },
+ "呢": {
+  "pinyin": "né",
+  "meaning": "wool",
+  "type": "pictophonetic",
+  "hint": "mouth",
+  "radical": "口",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": "meaning"
+   },
+   {
+    "char": "尼",
+    "meaning": "nun",
+    "pinyin": "ní",
+    "role": "sound"
+   }
+  ]
+ },
+ "很": {
+  "pinyin": "hěn",
+  "meaning": "very",
+  "type": "pictophonetic",
+  "hint": "step",
+  "radical": "彳",
+  "components": [
+   {
+    "char": "彳",
+    "meaning": "to step with the left foot",
+    "pinyin": "chì",
+    "role": "meaning"
+   },
+   {
+    "char": "艮",
+    "meaning": "blunt",
+    "pinyin": "gěn",
+    "role": "sound"
+   }
+  ]
+ },
+ "人": {
+  "pinyin": "rén",
+  "meaning": "man",
+  "type": "pictographic",
+  "hint": "The legs of a human being",
+  "radical": "人",
+  "components": []
+ },
+ "巴": {
+  "pinyin": "bā",
+  "meaning": "to desire",
+  "type": "",
+  "hint": "",
+  "radical": "巳",
+  "components": [
+   {
+    "char": "巳",
+    "meaning": "snake (zodiac)",
+    "pinyin": "sì",
+    "role": ""
+   }
+  ]
+ },
+ "西": {
+  "pinyin": "xī",
+  "meaning": "west",
+  "type": "pictographic",
+  "hint": "A bird settling into its nest, representing sunset; compare 東",
+  "radical": "西",
+  "components": [
+   {
+    "char": "兀",
+    "meaning": "weak",
+    "pinyin": "wù",
+    "role": ""
+   },
+   {
+    "char": "囗",
+    "meaning": "enclosure",
+    "pinyin": "wéi",
+    "role": ""
+   }
+  ]
+ },
+ "中": {
+  "pinyin": "zhōng",
+  "meaning": "central",
+  "type": "ideographic",
+  "hint": "A line 丨 through the center of a box 口",
+  "radical": "丨",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": ""
+   },
+   {
+    "char": "丨",
+    "meaning": "line",
+    "pinyin": "shù",
+    "role": ""
+   }
+  ]
+ },
+ "国": {
+  "pinyin": "guó",
+  "meaning": "country",
+  "type": "ideographic",
+  "hint": "Treasure 玉 within a country's borders 囗",
+  "radical": "囗",
+  "components": [
+   {
+    "char": "囗",
+    "meaning": "enclosure",
+    "pinyin": "wéi",
+    "role": ""
+   },
+   {
+    "char": "玉",
+    "meaning": "jade",
+    "pinyin": "yù",
+    "role": ""
+   }
+  ]
+ },
+ "的": {
+  "pinyin": "de",
+  "meaning": "aim",
+  "type": "",
+  "hint": "",
+  "radical": "白",
+  "components": [
+   {
+    "char": "白",
+    "meaning": "white",
+    "pinyin": "bái",
+    "role": ""
+   },
+   {
+    "char": "勺",
+    "meaning": "spoon",
+    "pinyin": "sháo",
+    "role": ""
+   }
+  ]
+ },
+ "了": {
+  "pinyin": "le",
+  "meaning": "clear",
+  "type": "pictographic",
+  "hint": "A child swaddled in blanklets; compare 子",
+  "radical": "亅",
+  "components": [
+   {
+    "char": "乛",
+    "meaning": "hook",
+    "pinyin": "ya",
+    "role": ""
+   },
+   {
+    "char": "亅",
+    "meaning": "hook",
+    "pinyin": "jué",
+    "role": ""
+   }
+  ]
+ },
+ "在": {
+  "pinyin": "zài",
+  "meaning": "at",
+  "type": "pictophonetic",
+  "hint": "earth",
+  "radical": "土",
+  "components": [
+   {
+    "char": "才",
+    "meaning": "ability",
+    "pinyin": "cái",
+    "role": "sound"
+   },
+   {
+    "char": "土",
+    "meaning": "soil",
+    "pinyin": "tǔ",
+    "role": "meaning"
+   }
+  ]
+ },
+ "有": {
+  "pinyin": "yǒu",
+  "meaning": "to have",
+  "type": "pictophonetic",
+  "hint": "",
+  "radical": "月",
+  "components": [
+   {
+    "char": "月",
+    "meaning": "moon",
+    "pinyin": "yuè",
+    "role": "sound"
+   }
+  ]
+ },
+ "他": {
+  "pinyin": "tā",
+  "meaning": "other",
+  "type": "ideographic",
+  "hint": "An additional, \"also\" 也  person 亻",
+  "radical": "亻",
+  "components": [
+   {
+    "char": "亻",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   },
+   {
+    "char": "也",
+    "meaning": "also",
+    "pinyin": "yě",
+    "role": ""
+   }
+  ]
+ },
+ "这": {
+  "pinyin": "zhè",
+  "meaning": "this",
+  "type": "",
+  "hint": "",
+  "radical": "辶",
+  "components": [
+   {
+    "char": "辶",
+    "meaning": "to walk",
+    "pinyin": "chuò",
+    "role": ""
+   },
+   {
+    "char": "文",
+    "meaning": "culture",
+    "pinyin": "wén",
+    "role": ""
+   }
+  ]
+ },
+ "就": {
+  "pinyin": "jiù",
+  "meaning": "just",
+  "type": "pictophonetic",
+  "hint": "specialty",
+  "radical": "尢",
+  "components": [
+   {
+    "char": "京",
+    "meaning": "capital city",
+    "pinyin": "jīng",
+    "role": "sound"
+   },
+   {
+    "char": "尤",
+    "meaning": "especially",
+    "pinyin": "yóu",
+    "role": "meaning"
+   }
+  ]
+ },
+ "个": {
+  "pinyin": "gè",
+  "meaning": "this",
+  "type": "ideographic",
+  "hint": "A tally 丨 of people 人",
+  "radical": "丨",
+  "components": [
+   {
+    "char": "人",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   },
+   {
+    "char": "丨",
+    "meaning": "line",
+    "pinyin": "shù",
+    "role": ""
+   }
+  ]
+ },
+ "和": {
+  "pinyin": "hé",
+  "meaning": "harmony",
+  "type": "pictophonetic",
+  "hint": "mouth",
+  "radical": "口",
+  "components": [
+   {
+    "char": "禾",
+    "meaning": "cereal",
+    "pinyin": "hé",
+    "role": "sound"
+   },
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": "meaning"
+   }
+  ]
+ },
+ "说": {
+  "pinyin": "shuō",
+  "meaning": "to speak",
+  "type": "pictophonetic",
+  "hint": "speech",
+  "radical": "讠",
+  "components": [
+   {
+    "char": "讠",
+    "meaning": "words",
+    "pinyin": "yán",
+    "role": "meaning"
+   },
+   {
+    "char": "兑",
+    "meaning": "cash",
+    "pinyin": "duì",
+    "role": "sound"
+   }
+  ]
+ },
+ "们": {
+  "pinyin": "men",
+  "meaning": "plural marker for pronouns and some nouns",
+  "type": "pictophonetic",
+  "hint": "people",
+  "radical": "亻",
+  "components": [
+   {
+    "char": "亻",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": "meaning"
+   },
+   {
+    "char": "门",
+    "meaning": "gate",
+    "pinyin": "mén",
+    "role": "sound"
+   }
+  ]
+ },
+ "要": {
+  "pinyin": "yào",
+  "meaning": "essential",
+  "type": "ideographic",
+  "hint": "A woman 女 with hands on her waist 覀",
+  "radical": "覀",
+  "components": [
+   {
+    "char": "覀",
+    "meaning": "west",
+    "pinyin": "xī",
+    "role": ""
+   },
+   {
+    "char": "女",
+    "meaning": "woman",
+    "pinyin": "nǚ",
+    "role": ""
+   }
+  ]
+ },
+ "一": {
+  "pinyin": "yī",
+  "meaning": "one",
+  "type": "ideographic",
+  "hint": "Represents heaven (天), earth (旦), or the number 1",
+  "radical": "一",
+  "components": []
+ },
+ "会": {
+  "pinyin": "huì",
+  "meaning": "to assemble",
+  "type": "ideographic",
+  "hint": "People 人 speaking 云",
+  "radical": "人",
+  "components": [
+   {
+    "char": "人",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   },
+   {
+    "char": "云",
+    "meaning": "cloud",
+    "pinyin": "yún",
+    "role": ""
+   }
+  ]
+ },
+ "也": {
+  "pinyin": "yě",
+  "meaning": "also",
+  "type": "",
+  "hint": "",
+  "radical": "乚",
+  "components": [
+   {
+    "char": "乚",
+    "meaning": "hook",
+    "pinyin": "gōu",
+    "role": ""
+   }
+  ]
+ },
+ "都": {
+  "pinyin": "dōu",
+  "meaning": "all",
+  "type": "pictophonetic",
+  "hint": "city",
+  "radical": "阝",
+  "components": [
+   {
+    "char": "者",
+    "meaning": "that which",
+    "pinyin": "zhě",
+    "role": "sound"
+   },
+   {
+    "char": "阝",
+    "meaning": "place",
+    "pinyin": "yì",
+    "role": "meaning"
+   }
+  ]
+ },
+ "到": {
+  "pinyin": "dào",
+  "meaning": "to go to",
+  "type": "pictophonetic",
+  "hint": "arrive",
+  "radical": "刂",
+  "components": [
+   {
+    "char": "至",
+    "meaning": "reach",
+    "pinyin": "zhì",
+    "role": "meaning"
+   },
+   {
+    "char": "刂",
+    "meaning": "knife",
+    "pinyin": "dāo",
+    "role": "sound"
+   }
+  ]
+ },
+ "上": {
+  "pinyin": "shàng",
+  "meaning": "above",
+  "type": "ideographic",
+  "hint": "One stroke on top of another; compare 下 (below)",
+  "radical": "一",
+  "components": [
+   {
+    "char": "⺊",
+    "meaning": "divination",
+    "pinyin": "",
+    "role": ""
+   },
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   }
+  ]
+ },
+ "来": {
+  "pinyin": "lái",
+  "meaning": "to arrive",
+  "type": "ideographic",
+  "hint": "A wheat plant that has not yet borne fruit; compare 來",
+  "radical": "木",
+  "components": [
+   {
+    "char": "未",
+    "meaning": "not yet",
+    "pinyin": "wèi",
+    "role": ""
+   },
+   {
+    "char": "丷",
+    "meaning": "two drops",
+    "pinyin": "ha",
+    "role": ""
+   }
+  ]
+ },
+ "还": {
+  "pinyin": "hái",
+  "meaning": "also",
+  "type": "ideographic",
+  "hint": "Not 不 moving 辶",
+  "radical": "辶",
+  "components": [
+   {
+    "char": "辶",
+    "meaning": "to walk",
+    "pinyin": "chuò",
+    "role": ""
+   },
+   {
+    "char": "不",
+    "meaning": "no",
+    "pinyin": "bù",
+    "role": ""
+   }
+  ]
+ },
+ "去": {
+  "pinyin": "qù",
+  "meaning": "to go away",
+  "type": "",
+  "hint": "",
+  "radical": "厶",
+  "components": [
+   {
+    "char": "土",
+    "meaning": "soil",
+    "pinyin": "tǔ",
+    "role": ""
+   },
+   {
+    "char": "厶",
+    "meaning": "private",
+    "pinyin": "sī",
+    "role": ""
+   }
+  ]
+ },
+ "她": {
+  "pinyin": "tā",
+  "meaning": "she",
+  "type": "ideographic",
+  "hint": "A woman 女 beside you 也",
+  "radical": "女",
+  "components": [
+   {
+    "char": "女",
+    "meaning": "woman",
+    "pinyin": "nǚ",
+    "role": ""
+   },
+   {
+    "char": "也",
+    "meaning": "also",
+    "pinyin": "yě",
+    "role": ""
+   }
+  ]
+ },
+ "着": {
+  "pinyin": "zhe",
+  "meaning": "to make a move",
+  "type": "",
+  "hint": "",
+  "radical": "目",
+  "components": [
+   {
+    "char": "羊",
+    "meaning": "sheep",
+    "pinyin": "yáng",
+    "role": ""
+   },
+   {
+    "char": "目",
+    "meaning": "eye",
+    "pinyin": "mù",
+    "role": ""
+   }
+  ]
+ },
+ "想": {
+  "pinyin": "xiǎng",
+  "meaning": "to believe",
+  "type": "pictophonetic",
+  "hint": "mind",
+  "radical": "心",
+  "components": [
+   {
+    "char": "相",
+    "meaning": "mutual",
+    "pinyin": "xiāng",
+    "role": "sound"
+   },
+   {
+    "char": "心",
+    "meaning": "heart",
+    "pinyin": "xīn",
+    "role": "meaning"
+   }
+  ]
+ },
+ "给": {
+  "pinyin": "gěi",
+  "meaning": "to give",
+  "type": "pictophonetic",
+  "hint": "thread",
+  "radical": "纟",
+  "components": [
+   {
+    "char": "纟",
+    "meaning": "silk",
+    "pinyin": "sī",
+    "role": "meaning"
+   },
+   {
+    "char": "合",
+    "meaning": "to combine",
+    "pinyin": "hé",
+    "role": "sound"
+   }
+  ]
+ },
+ "能": {
+  "pinyin": "néng",
+  "meaning": "can",
+  "type": "pictographic",
+  "hint": "A bear's head 厶, body ⺼, and claws 匕",
+  "radical": "⺼",
+  "components": [
+   {
+    "char": "厶",
+    "meaning": "private",
+    "pinyin": "sī",
+    "role": ""
+   },
+   {
+    "char": "⺼",
+    "meaning": "meat",
+    "pinyin": "",
+    "role": ""
+   },
+   {
+    "char": "匕",
+    "meaning": "spoon",
+    "pinyin": "bǐ",
+    "role": ""
+   },
+   {
+    "char": "匕",
+    "meaning": "spoon",
+    "pinyin": "bǐ",
+    "role": ""
+   }
+  ]
+ },
+ "那": {
+  "pinyin": "nà",
+  "meaning": "that",
+  "type": "",
+  "hint": "",
+  "radical": "阝",
+  "components": [
+   {
+    "char": "阝",
+    "meaning": "place",
+    "pinyin": "yì",
+    "role": ""
+   }
+  ]
+ },
+ "看": {
+  "pinyin": "kàn",
+  "meaning": "to look",
+  "type": "ideographic",
+  "hint": "Shielding one's eyes 目 with a hand 手 to look to the distance",
+  "radical": "目",
+  "components": [
+   {
+    "char": "手",
+    "meaning": "hand",
+    "pinyin": "shǒu",
+    "role": ""
+   },
+   {
+    "char": "目",
+    "meaning": "eye",
+    "pinyin": "mù",
+    "role": ""
+   }
+  ]
+ },
+ "做": {
+  "pinyin": "zuò",
+  "meaning": "to work",
+  "type": "ideographic",
+  "hint": "Someone 亻 who causes things to happen 故; 故 also provides the pronuncation",
+  "radical": "亻",
+  "components": [
+   {
+    "char": "亻",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   },
+   {
+    "char": "故",
+    "meaning": "reason",
+    "pinyin": "gù",
+    "role": ""
+   }
+  ]
+ },
+ "吧": {
+  "pinyin": "bā",
+  "meaning": "emphatic final particle",
+  "type": "pictophonetic",
+  "hint": "mouth",
+  "radical": "口",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": "meaning"
+   },
+   {
+    "char": "巴",
+    "meaning": "to desire",
+    "pinyin": "bā",
+    "role": "sound"
+   }
+  ]
+ },
+ "点": {
+  "pinyin": "diǎn",
+  "meaning": "dot",
+  "type": "pictophonetic",
+  "hint": "fire",
+  "radical": "灬",
+  "components": [
+   {
+    "char": "占",
+    "meaning": "to divine",
+    "pinyin": "zhàn",
+    "role": "sound"
+   },
+   {
+    "char": "灬",
+    "meaning": "fire",
+    "pinyin": "huǒ",
+    "role": "meaning"
+   }
+  ]
+ },
+ "过": {
+  "pinyin": "guò",
+  "meaning": "pass",
+  "type": "pictophonetic",
+  "hint": "walk",
+  "radical": "辶",
+  "components": [
+   {
+    "char": "辶",
+    "meaning": "to walk",
+    "pinyin": "chuò",
+    "role": "meaning"
+   },
+   {
+    "char": "寸",
+    "meaning": "inch",
+    "pinyin": "cùn",
+    "role": ""
+   }
+  ]
+ },
+ "大": {
+  "pinyin": "dà",
+  "meaning": "big",
+  "type": "ideographic",
+  "hint": "A man 人 with outstretched arms",
+  "radical": "大",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "人",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   }
+  ]
+ },
+ "从": {
+  "pinyin": "cóng",
+  "meaning": "from",
+  "type": "ideographic",
+  "hint": "One person 人 following another",
+  "radical": "人",
+  "components": [
+   {
+    "char": "人",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   },
+   {
+    "char": "人",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   }
+  ]
+ },
+ "下": {
+  "pinyin": "xià",
+  "meaning": "below",
+  "type": "ideographic",
+  "hint": "One stroke under another; compare 上 (above)",
+  "radical": "一",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "卜",
+    "meaning": "divination",
+    "pinyin": "bo",
+    "role": ""
+   }
+  ]
+ },
+ "里": {
+  "pinyin": "lǐ",
+  "meaning": "unit of distance equal to 0.5km",
+  "type": "ideographic",
+  "hint": "Unit of measure for farm 田 land 土",
+  "radical": "里",
+  "components": [
+   {
+    "char": "田",
+    "meaning": "field",
+    "pinyin": "tián",
+    "role": ""
+   },
+   {
+    "char": "土",
+    "meaning": "soil",
+    "pinyin": "tǔ",
+    "role": ""
+   }
+  ]
+ },
+ "真": {
+  "pinyin": "zhēn",
+  "meaning": "real",
+  "type": "ideographic",
+  "hint": "A straight 直 (that is, level) table 几",
+  "radical": "目",
+  "components": [
+   {
+    "char": "直",
+    "meaning": "straight",
+    "pinyin": "zhí",
+    "role": ""
+   },
+   {
+    "char": "几",
+    "meaning": "small table",
+    "pinyin": "jǐ",
+    "role": ""
+   }
+  ]
+ },
+ "现": {
+  "pinyin": "xiàn",
+  "meaning": "to appear",
+  "type": "ideographic",
+  "hint": "To see 见 jade 王; 见 also provides the pronunciation",
+  "radical": "王",
+  "components": [
+   {
+    "char": "王",
+    "meaning": "king",
+    "pinyin": "wáng",
+    "role": ""
+   },
+   {
+    "char": "见",
+    "meaning": "to see",
+    "pinyin": "jiàn",
+    "role": ""
+   }
+  ]
+ },
+ "年": {
+  "pinyin": "nián",
+  "meaning": "year",
+  "type": "ideographic",
+  "hint": "A man 干 carrying grain, representing the annual harvest",
+  "radical": "干",
+  "components": [
+   {
+    "char": "干",
+    "meaning": "arid",
+    "pinyin": "gàn",
+    "role": ""
+   }
+  ]
+ },
+ "用": {
+  "pinyin": "yòng",
+  "meaning": "to use",
+  "type": "",
+  "hint": "",
+  "radical": "用",
+  "components": [
+   {
+    "char": "冂",
+    "meaning": "border",
+    "pinyin": "jiōng",
+    "role": ""
+   }
+  ]
+ },
+ "多": {
+  "pinyin": "duō",
+  "meaning": "much",
+  "type": "ideographic",
+  "hint": "Two nights 夕, suggesting many",
+  "radical": "夕",
+  "components": [
+   {
+    "char": "夕",
+    "meaning": "evening",
+    "pinyin": "xī",
+    "role": ""
+   },
+   {
+    "char": "夕",
+    "meaning": "evening",
+    "pinyin": "xī",
+    "role": ""
+   }
+  ]
+ },
+ "两": {
+  "pinyin": "liǎng",
+  "meaning": "two",
+  "type": "ideographic",
+  "hint": "Two people 从 together in a cart",
+  "radical": "一",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "冂",
+    "meaning": "border",
+    "pinyin": "jiōng",
+    "role": ""
+   },
+   {
+    "char": "从",
+    "meaning": "from",
+    "pinyin": "cóng",
+    "role": ""
+   }
+  ]
+ },
+ "等": {
+  "pinyin": "děng",
+  "meaning": "rank",
+  "type": "ideographic",
+  "hint": "Bamboo strips ⺮ laid before a court 寺",
+  "radical": "⺮",
+  "components": [
+   {
+    "char": "⺮",
+    "meaning": "bamboo",
+    "pinyin": "zhú",
+    "role": ""
+   },
+   {
+    "char": "寺",
+    "meaning": "court",
+    "pinyin": "sì",
+    "role": ""
+   }
+  ]
+ },
+ "天": {
+  "pinyin": "tiān",
+  "meaning": "sky",
+  "type": "ideographic",
+  "hint": "The heavens 一 above a man 大",
+  "radical": "大",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "大",
+    "meaning": "big",
+    "pinyin": "dà",
+    "role": ""
+   }
+  ]
+ },
+ "出": {
+  "pinyin": "chū",
+  "meaning": "to go out",
+  "type": "ideographic",
+  "hint": "A sprout 屮 growing out of a container 凵",
+  "radical": "凵",
+  "components": [
+   {
+    "char": "屮",
+    "meaning": "sprout",
+    "pinyin": "chè",
+    "role": ""
+   },
+   {
+    "char": "凵",
+    "meaning": "container",
+    "pinyin": "qiǎn",
+    "role": ""
+   }
+  ]
+ },
+ "太": {
+  "pinyin": "tài",
+  "meaning": "very",
+  "type": "ideographic",
+  "hint": "A giant 大 with a normal-sized man 丶 for scale",
+  "radical": "大",
+  "components": [
+   {
+    "char": "大",
+    "meaning": "big",
+    "pinyin": "dà",
+    "role": ""
+   },
+   {
+    "char": "丶",
+    "meaning": "dot",
+    "pinyin": "diǎn",
+    "role": ""
+   }
+  ]
+ },
+ "最": {
+  "pinyin": "zuì",
+  "meaning": "most",
+  "type": "ideographic",
+  "hint": "To take place 取 under the sun 日 (that is, everywhere)",
+  "radical": "曰",
+  "components": [
+   {
+    "char": "日",
+    "meaning": "sun",
+    "pinyin": "rì",
+    "role": ""
+   },
+   {
+    "char": "取",
+    "meaning": "to take",
+    "pinyin": "qǔ",
+    "role": ""
+   }
+  ]
+ },
+ "次": {
+  "pinyin": "cì",
+  "meaning": "order",
+  "type": "ideographic",
+  "hint": "A person 欠 yawning multiple times 冫",
+  "radical": "欠",
+  "components": [
+   {
+    "char": "冫",
+    "meaning": "ice",
+    "pinyin": "bīng",
+    "role": ""
+   },
+   {
+    "char": "欠",
+    "meaning": "to lack",
+    "pinyin": "qiàn",
+    "role": ""
+   }
+  ]
+ },
+ "小": {
+  "pinyin": "xiǎo",
+  "meaning": "small",
+  "type": "ideographic",
+  "hint": "Dividing 八 by a line 亅",
+  "radical": "小",
+  "components": [
+   {
+    "char": "亅",
+    "meaning": "hook",
+    "pinyin": "jué",
+    "role": ""
+   },
+   {
+    "char": "八",
+    "meaning": "eight",
+    "pinyin": "bā",
+    "role": ""
+   }
+  ]
+ },
+ "知": {
+  "pinyin": "zhī",
+  "meaning": "to know",
+  "type": "pictophonetic",
+  "hint": "mouth",
+  "radical": "矢",
+  "components": [
+   {
+    "char": "矢",
+    "meaning": "arrow",
+    "pinyin": "shǐ",
+    "role": "sound"
+   },
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": "meaning"
+   }
+  ]
+ },
+ "道": {
+  "pinyin": "dào",
+  "meaning": "method",
+  "type": "pictophonetic",
+  "hint": "walk",
+  "radical": "辶",
+  "components": [
+   {
+    "char": "辶",
+    "meaning": "to walk",
+    "pinyin": "chuò",
+    "role": "meaning"
+   },
+   {
+    "char": "首",
+    "meaning": "chief",
+    "pinyin": "shǒu",
+    "role": "sound"
+   }
+  ]
+ },
+ "时": {
+  "pinyin": "shí",
+  "meaning": "time",
+  "type": "pictophonetic",
+  "hint": "day",
+  "radical": "日",
+  "components": [
+   {
+    "char": "日",
+    "meaning": "sun",
+    "pinyin": "rì",
+    "role": "meaning"
+   },
+   {
+    "char": "寸",
+    "meaning": "inch",
+    "pinyin": "cùn",
+    "role": ""
+   }
+  ]
+ },
+ "候": {
+  "pinyin": "hòu",
+  "meaning": "to wait",
+  "type": "pictophonetic",
+  "hint": "person",
+  "radical": "亻",
+  "components": [
+   {
+    "char": "亻",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": "meaning"
+   },
+   {
+    "char": "矦",
+    "meaning": "target",
+    "pinyin": "hóu",
+    "role": "sound"
+   }
+  ]
+ },
+ "走": {
+  "pinyin": "zǒu",
+  "meaning": "to walk",
+  "type": "ideographic",
+  "hint": "Someone 土 stepping with their foot 止",
+  "radical": "走",
+  "components": [
+   {
+    "char": "土",
+    "meaning": "soil",
+    "pinyin": "tǔ",
+    "role": ""
+   },
+   {
+    "char": "止",
+    "meaning": "to stop",
+    "pinyin": "zhǐ",
+    "role": ""
+   }
+  ]
+ },
+ "工": {
+  "pinyin": "gōng",
+  "meaning": "labor",
+  "type": "pictographic",
+  "hint": "A spade or other workman's tool",
+  "radical": "工",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "丄",
+    "meaning": "above",
+    "pinyin": "shàng",
+    "role": ""
+   }
+  ]
+ },
+ "作": {
+  "pinyin": "zuò",
+  "meaning": "to make",
+  "type": "ideographic",
+  "hint": "A person 亻 making something for the first time 乍; 乍 also provides the pronunciation",
+  "radical": "亻",
+  "components": [
+   {
+    "char": "亻",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   },
+   {
+    "char": "乍",
+    "meaning": "first time",
+    "pinyin": "zhà",
+    "role": ""
+   }
+  ]
+ },
+ "事": {
+  "pinyin": "shì",
+  "meaning": "affair",
+  "type": "",
+  "hint": "",
+  "radical": "亅",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": ""
+   },
+   {
+    "char": "彐",
+    "meaning": "hand (snout)",
+    "pinyin": "jì",
+    "role": ""
+   },
+   {
+    "char": "亅",
+    "meaning": "hook",
+    "pinyin": "jué",
+    "role": ""
+   }
+  ]
+ },
+ "后": {
+  "pinyin": "hòu",
+  "meaning": "after",
+  "type": "",
+  "hint": "",
+  "radical": "口",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": ""
+   }
+  ]
+ },
+ "家": {
+  "pinyin": "jiā",
+  "meaning": "house",
+  "type": "pictophonetic",
+  "hint": "roof",
+  "radical": "宀",
+  "components": [
+   {
+    "char": "宀",
+    "meaning": "roof",
+    "pinyin": "gài",
+    "role": "meaning"
+   },
+   {
+    "char": "豕",
+    "meaning": "pig",
+    "pinyin": "shǐ",
+    "role": "sound"
+   }
+  ]
+ },
+ "前": {
+  "pinyin": "qián",
+  "meaning": "in front",
+  "type": "",
+  "hint": "",
+  "radical": "刂",
+  "components": [
+   {
+    "char": "丷",
+    "meaning": "two drops",
+    "pinyin": "ha",
+    "role": ""
+   },
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "刖",
+    "meaning": "cut",
+    "pinyin": "yuè",
+    "role": ""
+   }
+  ]
+ },
+ "间": {
+  "pinyin": "jiān",
+  "meaning": "between",
+  "type": "ideographic",
+  "hint": "The sun 日 shining through a doorway 门",
+  "radical": "门",
+  "components": [
+   {
+    "char": "门",
+    "meaning": "gate",
+    "pinyin": "mén",
+    "role": ""
+   },
+   {
+    "char": "日",
+    "meaning": "sun",
+    "pinyin": "rì",
+    "role": ""
+   }
+  ]
+ },
+ "怎": {
+  "pinyin": "zěn",
+  "meaning": "what? why? how?",
+  "type": "pictophonetic",
+  "hint": "heart",
+  "radical": "心",
+  "components": [
+   {
+    "char": "乍",
+    "meaning": "first time",
+    "pinyin": "zhà",
+    "role": "sound"
+   },
+   {
+    "char": "心",
+    "meaning": "heart",
+    "pinyin": "xīn",
+    "role": "meaning"
+   }
+  ]
+ },
+ "爱": {
+  "pinyin": "ài",
+  "meaning": "to love",
+  "type": "ideographic",
+  "hint": "To bring a friend 友 into one's house 冖",
+  "radical": "爫",
+  "components": [
+   {
+    "char": "爫",
+    "meaning": "claws",
+    "pinyin": "zhǎo",
+    "role": ""
+   },
+   {
+    "char": "冖",
+    "meaning": "cover",
+    "pinyin": "mì",
+    "role": ""
+   },
+   {
+    "char": "友",
+    "meaning": "friend",
+    "pinyin": "yǒu",
+    "role": ""
+   }
+  ]
+ },
+ "地": {
+  "pinyin": "de",
+  "meaning": "earth",
+  "type": "pictophonetic",
+  "hint": "earth",
+  "radical": "土",
+  "components": [
+   {
+    "char": "土",
+    "meaning": "soil",
+    "pinyin": "tǔ",
+    "role": "meaning"
+   },
+   {
+    "char": "也",
+    "meaning": "also",
+    "pinyin": "yě",
+    "role": "sound"
+   }
+  ]
+ },
+ "些": {
+  "pinyin": "xiē",
+  "meaning": "little",
+  "type": "pictophonetic",
+  "hint": "two",
+  "radical": "二",
+  "components": [
+   {
+    "char": "此",
+    "meaning": "this",
+    "pinyin": "cǐ",
+    "role": "sound"
+   },
+   {
+    "char": "二",
+    "meaning": "two",
+    "pinyin": "èr",
+    "role": "meaning"
+   }
+  ]
+ },
+ "跟": {
+  "pinyin": "gēn",
+  "meaning": "heel",
+  "type": "pictophonetic",
+  "hint": "foot",
+  "radical": "足",
+  "components": [
+   {
+    "char": "足",
+    "meaning": "foot",
+    "pinyin": "zú",
+    "role": "meaning"
+   },
+   {
+    "char": "艮",
+    "meaning": "blunt",
+    "pinyin": "gěn",
+    "role": "sound"
+   }
+  ]
+ },
+ "喜": {
+  "pinyin": "xǐ",
+  "meaning": "to love",
+  "type": "ideographic",
+  "hint": "Singing 口 and beating drums 壴",
+  "radical": "口",
+  "components": [
+   {
+    "char": "壴",
+    "meaning": "drum",
+    "pinyin": "zhù",
+    "role": ""
+   },
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": ""
+   }
+  ]
+ },
+ "欢": {
+  "pinyin": "huān",
+  "meaning": "happy",
+  "type": "",
+  "hint": "",
+  "radical": "欠",
+  "components": [
+   {
+    "char": "又",
+    "meaning": "and",
+    "pinyin": "yòu",
+    "role": ""
+   },
+   {
+    "char": "欠",
+    "meaning": "to lack",
+    "pinyin": "qiàn",
+    "role": ""
+   }
+  ]
+ },
+ "吃": {
+  "pinyin": "chī",
+  "meaning": "to eat",
+  "type": "pictophonetic",
+  "hint": "mouth",
+  "radical": "口",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": "meaning"
+   },
+   {
+    "char": "乞",
+    "meaning": "to beg",
+    "pinyin": "qǐ",
+    "role": "sound"
+   }
+  ]
+ },
+ "谁": {
+  "pinyin": "shuí",
+  "meaning": "who? whom? whose? anyone?",
+  "type": "pictophonetic",
+  "hint": "speech",
+  "radical": "讠",
+  "components": [
+   {
+    "char": "讠",
+    "meaning": "words",
+    "pinyin": "yán",
+    "role": "meaning"
+   },
+   {
+    "char": "隹",
+    "meaning": "short-tailed bird",
+    "pinyin": "zhuī",
+    "role": "sound"
+   }
+  ]
+ },
+ "新": {
+  "pinyin": "xīn",
+  "meaning": "new",
+  "type": "ideographic",
+  "hint": "A freshly chopped 斤 tree 亲",
+  "radical": "斤",
+  "components": [
+   {
+    "char": "亲",
+    "meaning": "relatives",
+    "pinyin": "qīn",
+    "role": ""
+   },
+   {
+    "char": "斤",
+    "meaning": "axe",
+    "pinyin": "jīn",
+    "role": ""
+   }
+  ]
+ },
+ "找": {
+  "pinyin": "zhǎo",
+  "meaning": "to search for",
+  "type": "ideographic",
+  "hint": "To go searching with a spear 戈 in hand 扌",
+  "radical": "扌",
+  "components": [
+   {
+    "char": "扌",
+    "meaning": "hand",
+    "pinyin": "shǒu",
+    "role": ""
+   },
+   {
+    "char": "戈",
+    "meaning": "spear",
+    "pinyin": "gē",
+    "role": ""
+   }
+  ]
+ },
+ "打": {
+  "pinyin": "dǎ",
+  "meaning": "to attack",
+  "type": "pictophonetic",
+  "hint": "hand",
+  "radical": "扌",
+  "components": [
+   {
+    "char": "扌",
+    "meaning": "hand",
+    "pinyin": "shǒu",
+    "role": "meaning"
+   },
+   {
+    "char": "丁",
+    "meaning": "nail",
+    "pinyin": "dīng",
+    "role": "sound"
+   }
+  ]
+ },
+ "快": {
+  "pinyin": "kuài",
+  "meaning": "speedy",
+  "type": "ideographic",
+  "hint": "A decisive 夬 will 忄; 夬 also provides the pronunciation",
+  "radical": "忄",
+  "components": [
+   {
+    "char": "忄",
+    "meaning": "heart",
+    "pinyin": "xīn",
+    "role": ""
+   },
+   {
+    "char": "夬",
+    "meaning": "decisive",
+    "pinyin": "guài",
+    "role": ""
+   }
+  ]
+ },
+ "比": {
+  "pinyin": "bǐ",
+  "meaning": "to compare",
+  "type": "ideographic",
+  "hint": "Two spoons 匕 side-by-side; 匕 also provides the pronunciation",
+  "radical": "比",
+  "components": [
+   {
+    "char": "匕",
+    "meaning": "spoon",
+    "pinyin": "bǐ",
+    "role": ""
+   },
+   {
+    "char": "匕",
+    "meaning": "spoon",
+    "pinyin": "bǐ",
+    "role": ""
+   }
+  ]
+ },
+ "今": {
+  "pinyin": "jīn",
+  "meaning": "modern",
+  "type": "ideographic",
+  "hint": "A mouth 亼 talking about things",
+  "radical": "人",
+  "components": [
+   {
+    "char": "人",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   }
+  ]
+ },
+ "话": {
+  "pinyin": "huà",
+  "meaning": "talk",
+  "type": "ideographic",
+  "hint": "A spoken 讠 tongue 舌; 舌 also provides the pronunciation",
+  "radical": "讠",
+  "components": [
+   {
+    "char": "讠",
+    "meaning": "words",
+    "pinyin": "yán",
+    "role": ""
+   },
+   {
+    "char": "舌",
+    "meaning": "tongue",
+    "pinyin": "shé",
+    "role": ""
+   }
+  ]
+ },
+ "觉": {
+  "pinyin": "jué",
+  "meaning": "conscious",
+  "type": "pictophonetic",
+  "hint": "see",
+  "radical": "见",
+  "components": [
+   {
+    "char": "⺍",
+    "meaning": "small",
+    "pinyin": "",
+    "role": "sound"
+   },
+   {
+    "char": "冖",
+    "meaning": "cover",
+    "pinyin": "mì",
+    "role": ""
+   },
+   {
+    "char": "见",
+    "meaning": "to see",
+    "pinyin": "jiàn",
+    "role": "meaning"
+   }
+  ]
+ },
+ "得": {
+  "pinyin": "dé",
+  "meaning": "to obtain",
+  "type": "ideographic",
+  "hint": "A hand 寸 grabbing a shell 旦",
+  "radical": "彳",
+  "components": [
+   {
+    "char": "彳",
+    "meaning": "to step with the left foot",
+    "pinyin": "chì",
+    "role": ""
+   },
+   {
+    "char": "旦",
+    "meaning": "dawn",
+    "pinyin": "dàn",
+    "role": ""
+   },
+   {
+    "char": "寸",
+    "meaning": "inch",
+    "pinyin": "cùn",
+    "role": ""
+   }
+  ]
+ },
+ "月": {
+  "pinyin": "yuè",
+  "meaning": "moon",
+  "type": "pictographic",
+  "hint": "A crescent moon",
+  "radical": "月",
+  "components": [
+   {
+    "char": "冂",
+    "meaning": "border",
+    "pinyin": "jiōng",
+    "role": ""
+   },
+   {
+    "char": "二",
+    "meaning": "two",
+    "pinyin": "èr",
+    "role": ""
+   }
+  ]
+ },
+ "几": {
+  "pinyin": "jǐ",
+  "meaning": "small table",
+  "type": "pictographic",
+  "hint": "A small table; compare 丌",
+  "radical": "几",
+  "components": [
+   {
+    "char": "丿",
+    "meaning": "slash",
+    "pinyin": "piě",
+    "role": ""
+   },
+   {
+    "char": "乙",
+    "meaning": "second",
+    "pinyin": "yǐ",
+    "role": ""
+   }
+  ]
+ },
+ "车": {
+  "pinyin": "chē",
+  "meaning": "cart",
+  "type": "pictographic",
+  "hint": "Simplified form of 車, a cart with two wheels, seen from above",
+  "radical": "车",
+  "components": [
+   {
+    "char": "七",
+    "meaning": "seven",
+    "pinyin": "qī",
+    "role": ""
+   },
+   {
+    "char": "十",
+    "meaning": "ten",
+    "pinyin": "shí",
+    "role": ""
+   }
+  ]
+ },
+ "手": {
+  "pinyin": "shǒu",
+  "meaning": "hand",
+  "type": "pictographic",
+  "hint": "A hand with the fingers splayed",
+  "radical": "手",
+  "components": []
+ },
+ "听": {
+  "pinyin": "tīng",
+  "meaning": "to hear",
+  "type": "ideographic",
+  "hint": "Words 口 reaching an ear 斤",
+  "radical": "口",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": ""
+   },
+   {
+    "char": "斤",
+    "meaning": "axe",
+    "pinyin": "jīn",
+    "role": ""
+   }
+  ]
+ },
+ "非": {
+  "pinyin": "fēi",
+  "meaning": "not",
+  "type": "ideographic",
+  "hint": "Two bird's wings opposed; two people back-to-back",
+  "radical": "非",
+  "components": []
+ },
+ "常": {
+  "pinyin": "cháng",
+  "meaning": "common",
+  "type": "pictophonetic",
+  "hint": "cloth",
+  "radical": "巾",
+  "components": [
+   {
+    "char": "尚",
+    "meaning": "still",
+    "pinyin": "shàng",
+    "role": "sound"
+   },
+   {
+    "char": "巾",
+    "meaning": "cloth",
+    "pinyin": "jīn",
+    "role": "meaning"
+   }
+  ]
+ },
+ "开": {
+  "pinyin": "kāi",
+  "meaning": "to open",
+  "type": "ideographic",
+  "hint": "Simplified form of 開; hands 廾 lifting the latch 一 of a door",
+  "radical": "廾",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "廾",
+    "meaning": "two hands",
+    "pinyin": "gǒng",
+    "role": ""
+   }
+  ]
+ },
+ "孩": {
+  "pinyin": "hái",
+  "meaning": "baby",
+  "type": "pictophonetic",
+  "hint": "child",
+  "radical": "子",
+  "components": [
+   {
+    "char": "子",
+    "meaning": "son",
+    "pinyin": "zi",
+    "role": "meaning"
+   },
+   {
+    "char": "亥",
+    "meaning": "pig (zodiac)",
+    "pinyin": "hài",
+    "role": "sound"
+   }
+  ]
+ },
+ "子": {
+  "pinyin": "zi",
+  "meaning": "son",
+  "type": "pictographic",
+  "hint": "A child in a wrap, with outstretched arms but bundled legs",
+  "radical": "子",
+  "components": [
+   {
+    "char": "了",
+    "meaning": "clear",
+    "pinyin": "le",
+    "role": ""
+   },
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   }
+  ]
+ },
+ "别": {
+  "pinyin": "bié",
+  "meaning": "to separate",
+  "type": "ideographic",
+  "hint": "To draw boundaries 刂 between classes 另",
+  "radical": "刂",
+  "components": [
+   {
+    "char": "另",
+    "meaning": "another",
+    "pinyin": "lìng",
+    "role": ""
+   },
+   {
+    "char": "刂",
+    "meaning": "knife",
+    "pinyin": "dāo",
+    "role": ""
+   }
+  ]
+ },
+ "请": {
+  "pinyin": "qǐng",
+  "meaning": "to ask",
+  "type": "pictophonetic",
+  "hint": "speech",
+  "radical": "讠",
+  "components": [
+   {
+    "char": "讠",
+    "meaning": "words",
+    "pinyin": "yán",
+    "role": "meaning"
+   },
+   {
+    "char": "青",
+    "meaning": "blue-green",
+    "pinyin": "qīng",
+    "role": "sound"
+   }
+  ]
+ },
+ "钱": {
+  "pinyin": "qián",
+  "meaning": "money",
+  "type": "pictophonetic",
+  "hint": "money",
+  "radical": "钅",
+  "components": [
+   {
+    "char": "钅",
+    "meaning": "gold",
+    "pinyin": "jīn",
+    "role": "meaning"
+   },
+   {
+    "char": "戋",
+    "meaning": "small",
+    "pinyin": "jiān",
+    "role": "sound"
+   }
+  ]
+ },
+ "本": {
+  "pinyin": "běn",
+  "meaning": "root",
+  "type": "ideographic",
+  "hint": "A tree 木 with its roots highlighted",
+  "radical": "木",
+  "components": [
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": ""
+   },
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   }
+  ]
+ },
+ "回": {
+  "pinyin": "huí",
+  "meaning": "to return",
+  "type": "ideographic",
+  "hint": "Originally, a spiral signifying return",
+  "radical": "囗",
+  "components": [
+   {
+    "char": "囗",
+    "meaning": "enclosure",
+    "pinyin": "wéi",
+    "role": ""
+   },
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": ""
+   }
+  ]
+ },
+ "东": {
+  "pinyin": "dōng",
+  "meaning": "east",
+  "type": "pictographic",
+  "hint": "Simplified form of 東, the sun 日 rising behind a tree 木",
+  "radical": "一",
+  "components": [
+   {
+    "char": "七",
+    "meaning": "seven",
+    "pinyin": "qī",
+    "role": ""
+   },
+   {
+    "char": "小",
+    "meaning": "small",
+    "pinyin": "xiǎo",
+    "role": ""
+   }
+  ]
+ },
+ "三": {
+  "pinyin": "sān",
+  "meaning": "three",
+  "type": "ideographic",
+  "hint": "Three  parallel lines; compare 一 (one) and 二 (two)",
+  "radical": "一",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "二",
+    "meaning": "two",
+    "pinyin": "èr",
+    "role": ""
+   }
+  ]
+ },
+ "样": {
+  "pinyin": "yàng",
+  "meaning": "form",
+  "type": "pictophonetic",
+  "hint": "tree",
+  "radical": "木",
+  "components": [
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": "meaning"
+   },
+   {
+    "char": "羊",
+    "meaning": "sheep",
+    "pinyin": "yáng",
+    "role": "sound"
+   }
+  ]
+ },
+ "买": {
+  "pinyin": "mǎi",
+  "meaning": "to buy",
+  "type": "",
+  "hint": "",
+  "radical": "大",
+  "components": [
+   {
+    "char": "乛",
+    "meaning": "hook",
+    "pinyin": "ya",
+    "role": ""
+   },
+   {
+    "char": "头",
+    "meaning": "head",
+    "pinyin": "tóu",
+    "role": ""
+   }
+  ]
+ },
+ "重": {
+  "pinyin": "zhòng",
+  "meaning": "heavy",
+  "type": "ideographic",
+  "hint": "A burden carried for a thousand 千 miles 里",
+  "radical": "里",
+  "components": [
+   {
+    "char": "千",
+    "meaning": "thousand",
+    "pinyin": "qiān",
+    "role": ""
+   },
+   {
+    "char": "里",
+    "meaning": "village",
+    "pinyin": "lǐ",
+    "role": ""
+   }
+  ]
+ },
+ "问": {
+  "pinyin": "wèn",
+  "meaning": "to ask about",
+  "type": "pictophonetic",
+  "hint": "mouth",
+  "radical": "门",
+  "components": [
+   {
+    "char": "门",
+    "meaning": "gate",
+    "pinyin": "mén",
+    "role": "sound"
+   },
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": "meaning"
+   }
+  ]
+ },
+ "告": {
+  "pinyin": "gào",
+  "meaning": "to tell",
+  "type": "ideographic",
+  "hint": "To speak 口 with the force of an ox 牛",
+  "radical": "口",
+  "components": [
+   {
+    "char": "牛",
+    "meaning": "ox",
+    "pinyin": "niú",
+    "role": ""
+   },
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": ""
+   }
+  ]
+ },
+ "诉": {
+  "pinyin": "sù",
+  "meaning": "to accuse",
+  "type": "ideographic",
+  "hint": "Words 讠 of blame 斥; 斥 also provides the pronunciation",
+  "radical": "讠",
+  "components": [
+   {
+    "char": "讠",
+    "meaning": "words",
+    "pinyin": "yán",
+    "role": ""
+   },
+   {
+    "char": "斥",
+    "meaning": "to scold",
+    "pinyin": "chì",
+    "role": ""
+   }
+  ]
+ },
+ "方": {
+  "pinyin": "fāng",
+  "meaning": "square",
+  "type": "",
+  "hint": "",
+  "radical": "方",
+  "components": [
+   {
+    "char": "亠",
+    "meaning": "lid",
+    "pinyin": "tóu",
+    "role": ""
+   }
+  ]
+ },
+ "老": {
+  "pinyin": "lǎo",
+  "meaning": "old",
+  "type": "pictographic",
+  "hint": "A person bent over with long hair 匕 and a crutch; compare 耂",
+  "radical": "老",
+  "components": [
+   {
+    "char": "耂",
+    "meaning": "old",
+    "pinyin": "lǎo",
+    "role": ""
+   },
+   {
+    "char": "匕",
+    "meaning": "spoon",
+    "pinyin": "bǐ",
+    "role": ""
+   }
+  ]
+ },
+ "岁": {
+  "pinyin": "suì",
+  "meaning": "year",
+  "type": "",
+  "hint": "",
+  "radical": "山",
+  "components": [
+   {
+    "char": "山",
+    "meaning": "mountain",
+    "pinyin": "shān",
+    "role": ""
+   },
+   {
+    "char": "夕",
+    "meaning": "evening",
+    "pinyin": "xī",
+    "role": ""
+   }
+  ]
+ },
+ "行": {
+  "pinyin": "xíng",
+  "meaning": "to go",
+  "type": "ideographic",
+  "hint": "To take small steps 亍 with one's feet 彳",
+  "radical": "行",
+  "components": [
+   {
+    "char": "彳",
+    "meaning": "to step with the left foot",
+    "pinyin": "chì",
+    "role": ""
+   },
+   {
+    "char": "亍",
+    "meaning": "to take small steps",
+    "pinyin": "chù",
+    "role": ""
+   }
+  ]
+ },
+ "号": {
+  "pinyin": "hào",
+  "meaning": "mark",
+  "type": "pictophonetic",
+  "hint": "mouth",
+  "radical": "口",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": "meaning"
+   },
+   {
+    "char": "丂",
+    "meaning": "breath",
+    "pinyin": "kǎo",
+    "role": "sound"
+   }
+  ]
+ },
+ "放": {
+  "pinyin": "fàng",
+  "meaning": "to release",
+  "type": "pictophonetic",
+  "hint": "let go",
+  "radical": "攵",
+  "components": [
+   {
+    "char": "方",
+    "meaning": "square",
+    "pinyin": "fāng",
+    "role": "sound"
+   },
+   {
+    "char": "攵",
+    "meaning": "to rap",
+    "pinyin": "pū",
+    "role": "meaning"
+   }
+  ]
+ },
+ "朋": {
+  "pinyin": "péng",
+  "meaning": "friend",
+  "type": "ideographic",
+  "hint": "Two people 月 walking together",
+  "radical": "月",
+  "components": [
+   {
+    "char": "月",
+    "meaning": "moon",
+    "pinyin": "yuè",
+    "role": ""
+   },
+   {
+    "char": "月",
+    "meaning": "moon",
+    "pinyin": "yuè",
+    "role": ""
+   }
+  ]
+ },
+ "友": {
+  "pinyin": "yǒu",
+  "meaning": "friend",
+  "type": "ideographic",
+  "hint": "Two hands 又 joined, representing friendship; 又 also provides the pronunciation",
+  "radical": "又",
+  "components": [
+   {
+    "char": "又",
+    "meaning": "and",
+    "pinyin": "yòu",
+    "role": ""
+   }
+  ]
+ },
+ "住": {
+  "pinyin": "zhù",
+  "meaning": "to reside",
+  "type": "ideographic",
+  "hint": "A person 亻 who hosts 主; 主 also provides the pronunciation",
+  "radical": "亻",
+  "components": [
+   {
+    "char": "亻",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   },
+   {
+    "char": "主",
+    "meaning": "to own",
+    "pinyin": "zhǔ",
+    "role": ""
+   }
+  ]
+ },
+ "拿": {
+  "pinyin": "ná",
+  "meaning": "to bring",
+  "type": "pictophonetic",
+  "hint": "hand",
+  "radical": "手",
+  "components": [
+   {
+    "char": "合",
+    "meaning": "to combine",
+    "pinyin": "hé",
+    "role": "sound"
+   },
+   {
+    "char": "手",
+    "meaning": "hand",
+    "pinyin": "shǒu",
+    "role": "meaning"
+   }
+  ]
+ },
+ "高": {
+  "pinyin": "gāo",
+  "meaning": "tall",
+  "type": "pictographic",
+  "hint": "A tall palace",
+  "radical": "高",
+  "components": [
+   {
+    "char": "亠",
+    "meaning": "lid",
+    "pinyin": "tóu",
+    "role": ""
+   },
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": ""
+   },
+   {
+    "char": "冋",
+    "meaning": "border",
+    "pinyin": "jiōng",
+    "role": ""
+   }
+  ]
+ },
+ "正": {
+  "pinyin": "zhèng",
+  "meaning": "straight",
+  "type": "ideographic",
+  "hint": "A foot 止 stopping in the right place 一",
+  "radical": "止",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "止",
+    "meaning": "to stop",
+    "pinyin": "zhǐ",
+    "role": ""
+   }
+  ]
+ },
+ "先": {
+  "pinyin": "xiān",
+  "meaning": "first",
+  "type": "ideographic",
+  "hint": "Someone stepping 止 in front of another person 儿",
+  "radical": "儿",
+  "components": [
+   {
+    "char": "土",
+    "meaning": "soil",
+    "pinyin": "tǔ",
+    "role": ""
+   },
+   {
+    "char": "儿",
+    "meaning": "son",
+    "pinyin": "ér",
+    "role": ""
+   }
+  ]
+ },
+ "准": {
+  "pinyin": "zhǔn",
+  "meaning": "standard",
+  "type": "pictophonetic",
+  "hint": "water in a spirit level",
+  "radical": "冫",
+  "components": [
+   {
+    "char": "冫",
+    "meaning": "ice",
+    "pinyin": "bīng",
+    "role": "meaning"
+   },
+   {
+    "char": "隹",
+    "meaning": "short-tailed bird",
+    "pinyin": "zhuī",
+    "role": "sound"
+   }
+  ]
+ },
+ "备": {
+  "pinyin": "bèi",
+  "meaning": "to prepare",
+  "type": "ideographic",
+  "hint": "To go 夂 to the farm 田 to prepare for a harvest",
+  "radical": "夂",
+  "components": [
+   {
+    "char": "夂",
+    "meaning": "to go",
+    "pinyin": "zhǐ",
+    "role": ""
+   },
+   {
+    "char": "田",
+    "meaning": "field",
+    "pinyin": "tián",
+    "role": ""
+   }
+  ]
+ },
+ "水": {
+  "pinyin": "shuǐ",
+  "meaning": "water",
+  "type": "pictographic",
+  "hint": "A river running between two banks; compare 川",
+  "radical": "水",
+  "components": [
+   {
+    "char": "亅",
+    "meaning": "hook",
+    "pinyin": "jué",
+    "role": ""
+   }
+  ]
+ },
+ "进": {
+  "pinyin": "jìn",
+  "meaning": "to advance",
+  "type": "pictophonetic",
+  "hint": "walk",
+  "radical": "辶",
+  "components": [
+   {
+    "char": "辶",
+    "meaning": "to walk",
+    "pinyin": "chuò",
+    "role": "meaning"
+   },
+   {
+    "char": "井",
+    "meaning": "well",
+    "pinyin": "jǐng",
+    "role": "sound"
+   }
+  ]
+ },
+ "写": {
+  "pinyin": "xiě",
+  "meaning": "to write",
+  "type": "",
+  "hint": "",
+  "radical": "冖",
+  "components": [
+   {
+    "char": "冖",
+    "meaning": "cover",
+    "pinyin": "mì",
+    "role": ""
+   },
+   {
+    "char": "与",
+    "meaning": "and",
+    "pinyin": "yǔ",
+    "role": ""
+   }
+  ]
+ },
+ "您": {
+  "pinyin": "nín",
+  "meaning": "honorific for 'you'",
+  "type": "ideographic",
+  "hint": "You 你 said with affection 心",
+  "radical": "心",
+  "components": [
+   {
+    "char": "你",
+    "meaning": "you",
+    "pinyin": "nǐ",
+    "role": ""
+   },
+   {
+    "char": "心",
+    "meaning": "heart",
+    "pinyin": "xīn",
+    "role": ""
+   }
+  ]
+ },
+ "电": {
+  "pinyin": "diàn",
+  "meaning": "electricity",
+  "type": "ideographic",
+  "hint": "Simplified form of 電; lightning 申 from a storm cloud 雨",
+  "radical": "曰",
+  "components": [
+   {
+    "char": "曰",
+    "meaning": "to speak",
+    "pinyin": "yuē",
+    "role": ""
+   },
+   {
+    "char": "乚",
+    "meaning": "hook",
+    "pinyin": "gōu",
+    "role": ""
+   }
+  ]
+ },
+ "女": {
+  "pinyin": "nǚ",
+  "meaning": "woman",
+  "type": "pictographic",
+  "hint": "A woman turned to the side",
+  "radical": "女",
+  "components": []
+ },
+ "送": {
+  "pinyin": "sòng",
+  "meaning": "to see off",
+  "type": "ideographic",
+  "hint": "A person waving 关 to someone walking away 辶",
+  "radical": "辶",
+  "components": [
+   {
+    "char": "辶",
+    "meaning": "to walk",
+    "pinyin": "chuò",
+    "role": ""
+   },
+   {
+    "char": "关",
+    "meaning": "frontier pass",
+    "pinyin": "guān",
+    "role": ""
+   }
+  ]
+ },
+ "分": {
+  "pinyin": "fēn",
+  "meaning": "to divide",
+  "type": "ideographic",
+  "hint": "Pieces 八 being further subdivided with a knife 刀 ",
+  "radical": "刀",
+  "components": [
+   {
+    "char": "八",
+    "meaning": "eight",
+    "pinyin": "bā",
+    "role": ""
+   },
+   {
+    "char": "刀",
+    "meaning": "knife",
+    "pinyin": "dāo",
+    "role": ""
+   }
+  ]
+ },
+ "笑": {
+  "pinyin": "xiào",
+  "meaning": "to smile",
+  "type": "ideographic",
+  "hint": "A person 夭 with a big grin ⺮",
+  "radical": "⺮",
+  "components": [
+   {
+    "char": "⺮",
+    "meaning": "bamboo",
+    "pinyin": "zhú",
+    "role": ""
+   },
+   {
+    "char": "夭",
+    "meaning": "young",
+    "pinyin": "yāo",
+    "role": ""
+   }
+  ]
+ },
+ "帮": {
+  "pinyin": "bāng",
+  "meaning": "to help",
+  "type": "ideographic",
+  "hint": "A nation's 邦 flag 巾; 邦 also provides the pronunciation",
+  "radical": "巾",
+  "components": [
+   {
+    "char": "邦",
+    "meaning": "country",
+    "pinyin": "bāng",
+    "role": ""
+   },
+   {
+    "char": "巾",
+    "meaning": "cloth",
+    "pinyin": "jīn",
+    "role": ""
+   }
+  ]
+ },
+ "日": {
+  "pinyin": "rì",
+  "meaning": "sun",
+  "type": "pictographic",
+  "hint": "The sun",
+  "radical": "日",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": ""
+   },
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   }
+  ]
+ },
+ "站": {
+  "pinyin": "zhàn",
+  "meaning": "stand",
+  "type": "pictophonetic",
+  "hint": "stand",
+  "radical": "立",
+  "components": [
+   {
+    "char": "立",
+    "meaning": "to stand",
+    "pinyin": "lì",
+    "role": "meaning"
+   },
+   {
+    "char": "占",
+    "meaning": "to divine",
+    "pinyin": "zhàn",
+    "role": "sound"
+   }
+  ]
+ },
+ "路": {
+  "pinyin": "lù",
+  "meaning": "road",
+  "type": "pictophonetic",
+  "hint": "foot",
+  "radical": "足",
+  "components": [
+   {
+    "char": "足",
+    "meaning": "foot",
+    "pinyin": "zú",
+    "role": "meaning"
+   },
+   {
+    "char": "各",
+    "meaning": "individual",
+    "pinyin": "gè",
+    "role": "sound"
+   }
+  ]
+ },
+ "男": {
+  "pinyin": "nán",
+  "meaning": "man",
+  "type": "ideographic",
+  "hint": "Someone who can work 力 the farm 田",
+  "radical": "田",
+  "components": [
+   {
+    "char": "田",
+    "meaning": "field",
+    "pinyin": "tián",
+    "role": ""
+   },
+   {
+    "char": "力",
+    "meaning": "strength",
+    "pinyin": "lì",
+    "role": ""
+   }
+  ]
+ },
+ "门": {
+  "pinyin": "mén",
+  "meaning": "gate",
+  "type": "pictographic",
+  "hint": "An open doorway or gate",
+  "radical": "门",
+  "components": [
+   {
+    "char": "丶",
+    "meaning": "dot",
+    "pinyin": "diǎn",
+    "role": ""
+   },
+   {
+    "char": "丨",
+    "meaning": "line",
+    "pinyin": "shù",
+    "role": ""
+   }
+  ]
+ },
+ "喝": {
+  "pinyin": "hē",
+  "meaning": "to drink",
+  "type": "pictophonetic",
+  "hint": "mouth",
+  "radical": "口",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": "meaning"
+   },
+   {
+    "char": "曷",
+    "meaning": "what",
+    "pinyin": "hé",
+    "role": "sound"
+   }
+  ]
+ },
+ "穿": {
+  "pinyin": "chuān",
+  "meaning": "to drill",
+  "type": "pictophonetic",
+  "hint": "tooth",
+  "radical": "穴",
+  "components": [
+   {
+    "char": "穴",
+    "meaning": "cave",
+    "pinyin": "xué",
+    "role": "sound"
+   },
+   {
+    "char": "牙",
+    "meaning": "tooth",
+    "pinyin": "yá",
+    "role": "meaning"
+   }
+  ]
+ },
+ "学": {
+  "pinyin": "xué",
+  "meaning": "learning",
+  "type": "ideographic",
+  "hint": "A building 冖 where children 子 study; ⺍ provides the pronunciation",
+  "radical": "子",
+  "components": [
+   {
+    "char": "⺍",
+    "meaning": "small",
+    "pinyin": "",
+    "role": ""
+   },
+   {
+    "char": "冖",
+    "meaning": "cover",
+    "pinyin": "mì",
+    "role": ""
+   },
+   {
+    "char": "子",
+    "meaning": "son",
+    "pinyin": "zi",
+    "role": ""
+   }
+  ]
+ },
+ "校": {
+  "pinyin": "xiào",
+  "meaning": "school",
+  "type": "pictophonetic",
+  "hint": "wood",
+  "radical": "木",
+  "components": [
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": "meaning"
+   },
+   {
+    "char": "交",
+    "meaning": "to connect",
+    "pinyin": "jiāo",
+    "role": "sound"
+   }
+  ]
+ },
+ "花": {
+  "pinyin": "huā",
+  "meaning": "flower",
+  "type": "ideographic",
+  "hint": "A flower 艹 in bloom 化; 化 also provides the pronunciation",
+  "radical": "艹",
+  "components": [
+   {
+    "char": "艹",
+    "meaning": "grass",
+    "pinyin": "cǎo",
+    "role": ""
+   },
+   {
+    "char": "化",
+    "meaning": "to change",
+    "pinyin": "huà",
+    "role": ""
+   }
+  ]
+ },
+ "坐": {
+  "pinyin": "zuò",
+  "meaning": "seat",
+  "type": "ideographic",
+  "hint": "Two people 从 sitting on the ground 土",
+  "radical": "土",
+  "components": [
+   {
+    "char": "从",
+    "meaning": "from",
+    "pinyin": "cóng",
+    "role": ""
+   },
+   {
+    "char": "土",
+    "meaning": "soil",
+    "pinyin": "tǔ",
+    "role": ""
+   }
+  ]
+ },
+ "早": {
+  "pinyin": "zǎo",
+  "meaning": "early",
+  "type": "ideographic",
+  "hint": "The first rays 十 of the sun 日",
+  "radical": "日",
+  "components": [
+   {
+    "char": "日",
+    "meaning": "sun",
+    "pinyin": "rì",
+    "role": ""
+   },
+   {
+    "char": "十",
+    "meaning": "ten",
+    "pinyin": "shí",
+    "role": ""
+   }
+  ]
+ },
+ "身": {
+  "pinyin": "shēn",
+  "meaning": "body",
+  "type": "pictographic",
+  "hint": "A pregnant woman",
+  "radical": "身",
+  "components": []
+ },
+ "干": {
+  "pinyin": "gàn",
+  "meaning": "arid",
+  "type": "pictographic",
+  "hint": "A club or axe",
+  "radical": "十",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "十",
+    "meaning": "ten",
+    "pinyin": "shí",
+    "role": ""
+   }
+  ]
+ },
+ "认": {
+  "pinyin": "rèn",
+  "meaning": "to know",
+  "type": "pictophonetic",
+  "hint": "speech",
+  "radical": "讠",
+  "components": [
+   {
+    "char": "讠",
+    "meaning": "words",
+    "pinyin": "yán",
+    "role": "meaning"
+   },
+   {
+    "char": "人",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": "sound"
+   }
+  ]
+ },
+ "识": {
+  "pinyin": "shí",
+  "meaning": "knowledge",
+  "type": "pictophonetic",
+  "hint": "speech",
+  "radical": "讠",
+  "components": [
+   {
+    "char": "讠",
+    "meaning": "words",
+    "pinyin": "yán",
+    "role": "meaning"
+   },
+   {
+    "char": "只",
+    "meaning": "only",
+    "pinyin": "zhī",
+    "role": "sound"
+   }
+  ]
+ },
+ "睡": {
+  "pinyin": "shuì",
+  "meaning": "to sleep",
+  "type": "pictophonetic",
+  "hint": "eye",
+  "radical": "目",
+  "components": [
+   {
+    "char": "目",
+    "meaning": "eye",
+    "pinyin": "mù",
+    "role": "meaning"
+   },
+   {
+    "char": "垂",
+    "meaning": "to hang",
+    "pinyin": "chuí",
+    "role": "sound"
+   }
+  ]
+ },
+ "明": {
+  "pinyin": "míng",
+  "meaning": "bright",
+  "type": "ideographic",
+  "hint": "The light of the sun 日 and moon 月",
+  "radical": "日",
+  "components": [
+   {
+    "char": "日",
+    "meaning": "sun",
+    "pinyin": "rì",
+    "role": ""
+   },
+   {
+    "char": "月",
+    "meaning": "moon",
+    "pinyin": "yuè",
+    "role": ""
+   }
+  ]
+ },
+ "四": {
+  "pinyin": "sì",
+  "meaning": "four",
+  "type": "ideographic",
+  "hint": "A child 儿 in a room with four walls 囗",
+  "radical": "囗",
+  "components": [
+   {
+    "char": "囗",
+    "meaning": "enclosure",
+    "pinyin": "wéi",
+    "role": ""
+   },
+   {
+    "char": "儿",
+    "meaning": "son",
+    "pinyin": "ér",
+    "role": ""
+   }
+  ]
+ },
+ "块": {
+  "pinyin": "kuài",
+  "meaning": "piece",
+  "type": "pictophonetic",
+  "hint": "earth",
+  "radical": "土",
+  "components": [
+   {
+    "char": "土",
+    "meaning": "soil",
+    "pinyin": "tǔ",
+    "role": "meaning"
+   },
+   {
+    "char": "夬",
+    "meaning": "decisive",
+    "pinyin": "guài",
+    "role": "sound"
+   }
+  ]
+ },
+ "外": {
+  "pinyin": "wài",
+  "meaning": "out",
+  "type": "ideographic",
+  "hint": "Night-time 夕 divinations 卜; the supernatural, the foreign",
+  "radical": "夕",
+  "components": [
+   {
+    "char": "夕",
+    "meaning": "evening",
+    "pinyin": "xī",
+    "role": ""
+   },
+   {
+    "char": "卜",
+    "meaning": "divination",
+    "pinyin": "bo",
+    "role": ""
+   }
+  ]
+ },
+ "晚": {
+  "pinyin": "wǎn",
+  "meaning": "night",
+  "type": "ideographic",
+  "hint": "Avoiding 免 the sun 日; 免 also provides the pronunciation",
+  "radical": "日",
+  "components": [
+   {
+    "char": "日",
+    "meaning": "sun",
+    "pinyin": "rì",
+    "role": ""
+   },
+   {
+    "char": "免",
+    "meaning": "to spare",
+    "pinyin": "miǎn",
+    "role": ""
+   }
+  ]
+ },
+ "妈": {
+  "pinyin": "mā",
+  "meaning": "mother",
+  "type": "pictophonetic",
+  "hint": "woman",
+  "radical": "女",
+  "components": [
+   {
+    "char": "女",
+    "meaning": "woman",
+    "pinyin": "nǚ",
+    "role": "meaning"
+   },
+   {
+    "char": "马",
+    "meaning": "horse",
+    "pinyin": "mǎ",
+    "role": "sound"
+   }
+  ]
+ },
+ "球": {
+  "pinyin": "qiú",
+  "meaning": "ball",
+  "type": "pictophonetic",
+  "hint": "jade",
+  "radical": "王",
+  "components": [
+   {
+    "char": "王",
+    "meaning": "king",
+    "pinyin": "wáng",
+    "role": "meaning"
+   },
+   {
+    "char": "求",
+    "meaning": "to seek",
+    "pinyin": "qiú",
+    "role": "sound"
+   }
+  ]
+ },
+ "少": {
+  "pinyin": "shǎo",
+  "meaning": "few",
+  "type": "pictographic",
+  "hint": "Grains of sand; 小 provides the pronunciation and meaning",
+  "radical": "小",
+  "components": [
+   {
+    "char": "小",
+    "meaning": "small",
+    "pinyin": "xiǎo",
+    "role": ""
+   },
+   {
+    "char": "丿",
+    "meaning": "slash",
+    "pinyin": "piě",
+    "role": ""
+   }
+  ]
+ },
+ "第": {
+  "pinyin": "dì",
+  "meaning": "sequence",
+  "type": "ideographic",
+  "hint": "Bamboo strips ⺮ arrayed in sequence; 弟 provides the pronunciation",
+  "radical": "⺮",
+  "components": [
+   {
+    "char": "⺮",
+    "meaning": "bamboo",
+    "pinyin": "zhú",
+    "role": ""
+   },
+   {
+    "char": "弟",
+    "meaning": "young brother",
+    "pinyin": "dì",
+    "role": ""
+   }
+  ]
+ },
+ "二": {
+  "pinyin": "èr",
+  "meaning": "two",
+  "type": "ideographic",
+  "hint": "Two  parallel lines; compare 一 (one) and 三 (three)",
+  "radical": "二",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   }
+  ]
+ },
+ "错": {
+  "pinyin": "cuò",
+  "meaning": "error",
+  "type": "ideographic",
+  "hint": "Gold 钅 that once was 昔 but is lost",
+  "radical": "钅",
+  "components": [
+   {
+    "char": "钅",
+    "meaning": "gold",
+    "pinyin": "jīn",
+    "role": ""
+   },
+   {
+    "char": "昔",
+    "meaning": "past",
+    "pinyin": "xī",
+    "role": ""
+   }
+  ]
+ },
+ "难": {
+  "pinyin": "nán",
+  "meaning": "hard",
+  "type": "ideographic",
+  "hint": "A hand 又 trying to grasp at a bird 隹",
+  "radical": "又",
+  "components": [
+   {
+    "char": "又",
+    "meaning": "and",
+    "pinyin": "yòu",
+    "role": ""
+   },
+   {
+    "char": "隹",
+    "meaning": "short-tailed bird",
+    "pinyin": "zhuī",
+    "role": ""
+   }
+  ]
+ },
+ "影": {
+  "pinyin": "yǐng",
+  "meaning": "shadow",
+  "type": "pictophonetic",
+  "hint": "sunlight",
+  "radical": "彡",
+  "components": [
+   {
+    "char": "景",
+    "meaning": "scenery",
+    "pinyin": "jǐng",
+    "role": "sound"
+   },
+   {
+    "char": "彡",
+    "meaning": "hair",
+    "pinyin": "shān",
+    "role": "meaning"
+   }
+  ]
+ },
+ "哪": {
+  "pinyin": "nǎ",
+  "meaning": "which? where? how?",
+  "type": "pictophonetic",
+  "hint": "mouth",
+  "radical": "口",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": "meaning"
+   },
+   {
+    "char": "那",
+    "meaning": "that",
+    "pinyin": "nà",
+    "role": "sound"
+   }
+  ]
+ },
+ "跑": {
+  "pinyin": "pǎo",
+  "meaning": "to run",
+  "type": "pictophonetic",
+  "hint": "foot",
+  "radical": "足",
+  "components": [
+   {
+    "char": "足",
+    "meaning": "foot",
+    "pinyin": "zú",
+    "role": "meaning"
+   },
+   {
+    "char": "包",
+    "meaning": "wrap",
+    "pinyin": "bāo",
+    "role": "sound"
+   }
+  ]
+ },
+ "昨": {
+  "pinyin": "zuó",
+  "meaning": "yesterday",
+  "type": "pictophonetic",
+  "hint": "day",
+  "radical": "日",
+  "components": [
+   {
+    "char": "日",
+    "meaning": "sun",
+    "pinyin": "rì",
+    "role": "meaning"
+   },
+   {
+    "char": "乍",
+    "meaning": "first time",
+    "pinyin": "zhà",
+    "role": "sound"
+   }
+  ]
+ },
+ "书": {
+  "pinyin": "shū",
+  "meaning": "book",
+  "type": "ideographic",
+  "hint": "A mark made by a pen ⺺",
+  "radical": "丨",
+  "components": [
+   {
+    "char": "丨",
+    "meaning": "line",
+    "pinyin": "shù",
+    "role": ""
+   }
+  ]
+ },
+ "五": {
+  "pinyin": "wǔ",
+  "meaning": "five",
+  "type": "ideographic",
+  "hint": "Five elements (the cross with the extra stroke) between heaven 一 and earth 一 ",
+  "radical": "二",
+  "components": [
+   {
+    "char": "二",
+    "meaning": "two",
+    "pinyin": "èr",
+    "role": ""
+   }
+  ]
+ },
+ "生": {
+  "pinyin": "shēng",
+  "meaning": "life",
+  "type": "ideographic",
+  "hint": " A shoot 屮 growing in the soil 土",
+  "radical": "生",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "土",
+    "meaning": "soil",
+    "pinyin": "tǔ",
+    "role": ""
+   }
+  ]
+ },
+ "动": {
+  "pinyin": "dòng",
+  "meaning": "to move",
+  "type": "pictophonetic",
+  "hint": "strength",
+  "radical": "力",
+  "components": [
+   {
+    "char": "云",
+    "meaning": "cloud",
+    "pinyin": "yún",
+    "role": ""
+   },
+   {
+    "char": "力",
+    "meaning": "strength",
+    "pinyin": "lì",
+    "role": "meaning"
+   }
+  ]
+ },
+ "医": {
+  "pinyin": "yī",
+  "meaning": "to cure",
+  "type": "pictophonetic",
+  "hint": "arrow",
+  "radical": "匸",
+  "components": [
+   {
+    "char": "匸",
+    "meaning": "box",
+    "pinyin": "xì",
+    "role": "sound"
+   },
+   {
+    "char": "矢",
+    "meaning": "arrow",
+    "pinyin": "shǐ",
+    "role": "meaning"
+   }
+  ]
+ },
+ "院": {
+  "pinyin": "yuàn",
+  "meaning": "court",
+  "type": "pictophonetic",
+  "hint": "place",
+  "radical": "阝",
+  "components": [
+   {
+    "char": "阝",
+    "meaning": "place",
+    "pinyin": "yì",
+    "role": "meaning"
+   },
+   {
+    "char": "完",
+    "meaning": "to complete",
+    "pinyin": "wán",
+    "role": "sound"
+   }
+  ]
+ },
+ "远": {
+  "pinyin": "yuǎn",
+  "meaning": "distant",
+  "type": "pictophonetic",
+  "hint": "walk",
+  "radical": "辶",
+  "components": [
+   {
+    "char": "辶",
+    "meaning": "to walk",
+    "pinyin": "chuò",
+    "role": "meaning"
+   },
+   {
+    "char": "元",
+    "meaning": "first",
+    "pinyin": "yuán",
+    "role": "sound"
+   }
+  ]
+ },
+ "口": {
+  "pinyin": "kǒu",
+  "meaning": "mouth",
+  "type": "pictographic",
+  "hint": "An open mouth",
+  "radical": "口",
+  "components": [
+   {
+    "char": "冂",
+    "meaning": "border",
+    "pinyin": "jiōng",
+    "role": ""
+   },
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   }
+  ]
+ },
+ "儿": {
+  "pinyin": "ér",
+  "meaning": "son",
+  "type": "pictographic",
+  "hint": "Simplified form of 兒, a picture of a child; compare 人",
+  "radical": "儿",
+  "components": [
+   {
+    "char": "丿",
+    "meaning": "slash",
+    "pinyin": "piě",
+    "role": ""
+   },
+   {
+    "char": "乚",
+    "meaning": "hook",
+    "pinyin": "gōu",
+    "role": ""
+   }
+  ]
+ },
+ "白": {
+  "pinyin": "bái",
+  "meaning": "white",
+  "type": "ideographic",
+  "hint": "A burning candle; the rays of the sun",
+  "radical": "白",
+  "components": [
+   {
+    "char": "日",
+    "meaning": "sun",
+    "pinyin": "rì",
+    "role": ""
+   }
+  ]
+ },
+ "杯": {
+  "pinyin": "bēi",
+  "meaning": "cup",
+  "type": "pictophonetic",
+  "hint": "tree",
+  "radical": "木",
+  "components": [
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": "meaning"
+   },
+   {
+    "char": "不",
+    "meaning": "no",
+    "pinyin": "bù",
+    "role": "sound"
+   }
+  ]
+ },
+ "记": {
+  "pinyin": "jì",
+  "meaning": "mark",
+  "type": "ideographic",
+  "hint": "A private 己 note 讠; 己 also provides the pronunciation",
+  "radical": "讠",
+  "components": [
+   {
+    "char": "讠",
+    "meaning": "words",
+    "pinyin": "yán",
+    "role": ""
+   },
+   {
+    "char": "己",
+    "meaning": "self",
+    "pinyin": "jǐ",
+    "role": ""
+   }
+  ]
+ },
+ "歌": {
+  "pinyin": "gē",
+  "meaning": "song",
+  "type": "pictophonetic",
+  "hint": "breath",
+  "radical": "欠",
+  "components": [
+   {
+    "char": "哥",
+    "meaning": "elder brother",
+    "pinyin": "gē",
+    "role": "sound"
+   },
+   {
+    "char": "欠",
+    "meaning": "to lack",
+    "pinyin": "qiàn",
+    "role": "meaning"
+   }
+  ]
+ },
+ "半": {
+  "pinyin": "bàn",
+  "meaning": "half",
+  "type": "ideographic",
+  "hint": "A cow 牛 splitting 丷 wood in half",
+  "radical": "十",
+  "components": [
+   {
+    "char": "丷",
+    "meaning": "two drops",
+    "pinyin": "ha",
+    "role": ""
+   },
+   {
+    "char": "牛",
+    "meaning": "ox",
+    "pinyin": "niú",
+    "role": ""
+   }
+  ]
+ },
+ "体": {
+  "pinyin": "tǐ",
+  "meaning": "body",
+  "type": "",
+  "hint": "",
+  "radical": "亻",
+  "components": [
+   {
+    "char": "亻",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   },
+   {
+    "char": "本",
+    "meaning": "root",
+    "pinyin": "běn",
+    "role": ""
+   }
+  ]
+ },
+ "元": {
+  "pinyin": "yuán",
+  "meaning": "first",
+  "type": "pictographic",
+  "hint": "A man 儿 with two lines emphasizing their head 二",
+  "radical": "儿",
+  "components": [
+   {
+    "char": "二",
+    "meaning": "two",
+    "pinyin": "èr",
+    "role": ""
+   },
+   {
+    "char": "儿",
+    "meaning": "son",
+    "pinyin": "ér",
+    "role": ""
+   }
+  ]
+ },
+ "包": {
+  "pinyin": "bāo",
+  "meaning": "wrap",
+  "type": "ideographic",
+  "hint": "To swaddle 勹 a baby 巳; 勹 also provides the pronunciation",
+  "radical": "勹",
+  "components": [
+   {
+    "char": "勹",
+    "meaning": "wrap",
+    "pinyin": "bāo",
+    "role": ""
+   },
+   {
+    "char": "巳",
+    "meaning": "snake (zodiac)",
+    "pinyin": "sì",
+    "role": ""
+   }
+  ]
+ },
+ "楼": {
+  "pinyin": "lóu",
+  "meaning": "multi-story building",
+  "type": "pictophonetic",
+  "hint": "wood",
+  "radical": "木",
+  "components": [
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": "meaning"
+   },
+   {
+    "char": "娄",
+    "meaning": "to drag",
+    "pinyin": "lóu",
+    "role": "sound"
+   }
+  ]
+ },
+ "视": {
+  "pinyin": "shì",
+  "meaning": "to look at",
+  "type": "pictophonetic",
+  "hint": "see",
+  "radical": "见",
+  "components": [
+   {
+    "char": "礻",
+    "meaning": "spirit",
+    "pinyin": "shì",
+    "role": "sound"
+   },
+   {
+    "char": "见",
+    "meaning": "to see",
+    "pinyin": "jiàn",
+    "role": "meaning"
+   }
+  ]
+ },
+ "飞": {
+  "pinyin": "fēi",
+  "meaning": "to fly",
+  "type": "pictographic",
+  "hint": "A bird flapping its wings",
+  "radical": "飞",
+  "components": []
+ },
+ "介": {
+  "pinyin": "jiè",
+  "meaning": "agent",
+  "type": "ideographic",
+  "hint": "A border 八 dividing people 人",
+  "radical": "人",
+  "components": [
+   {
+    "char": "人",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   }
+  ]
+ },
+ "绍": {
+  "pinyin": "shào",
+  "meaning": "to connect",
+  "type": "pictophonetic",
+  "hint": "thread",
+  "radical": "纟",
+  "components": [
+   {
+    "char": "纟",
+    "meaning": "silk",
+    "pinyin": "sī",
+    "role": "meaning"
+   },
+   {
+    "char": "召",
+    "meaning": "imperial decree",
+    "pinyin": "zhào",
+    "role": "sound"
+   }
+  ]
+ },
+ "午": {
+  "pinyin": "wǔ",
+  "meaning": "noon",
+  "type": "",
+  "hint": "",
+  "radical": "十",
+  "components": [
+   {
+    "char": "丿",
+    "meaning": "slash",
+    "pinyin": "piě",
+    "role": ""
+   },
+   {
+    "char": "干",
+    "meaning": "arid",
+    "pinyin": "gàn",
+    "role": ""
+   }
+  ]
+ },
+ "习": {
+  "pinyin": "xí",
+  "meaning": "to study",
+  "type": "",
+  "hint": "",
+  "radical": "冫",
+  "components": [
+   {
+    "char": "冫",
+    "meaning": "ice",
+    "pinyin": "bīng",
+    "role": ""
+   }
+  ]
+ },
+ "师": {
+  "pinyin": "shī",
+  "meaning": "teacher",
+  "type": "ideographic",
+  "hint": "To skillfully wield 帀 a knife 刂",
+  "radical": "巾",
+  "components": [
+   {
+    "char": "刂",
+    "meaning": "knife",
+    "pinyin": "dāo",
+    "role": ""
+   },
+   {
+    "char": "帀",
+    "meaning": "to rotate",
+    "pinyin": "zā",
+    "role": ""
+   }
+  ]
+ },
+ "六": {
+  "pinyin": "liù",
+  "meaning": "six",
+  "type": "",
+  "hint": "",
+  "radical": "八",
+  "components": [
+   {
+    "char": "亠",
+    "meaning": "lid",
+    "pinyin": "tóu",
+    "role": ""
+   },
+   {
+    "char": "八",
+    "meaning": "eight",
+    "pinyin": "bā",
+    "role": ""
+   }
+  ]
+ },
+ "唱": {
+  "pinyin": "chàng",
+  "meaning": "to sing",
+  "type": "pictophonetic",
+  "hint": "mouth",
+  "radical": "口",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": "meaning"
+   },
+   {
+    "char": "昌",
+    "meaning": "sunlight",
+    "pinyin": "chāng",
+    "role": "sound"
+   }
+  ]
+ },
+ "病": {
+  "pinyin": "bìng",
+  "meaning": "sickness",
+  "type": "pictophonetic",
+  "hint": "sickness",
+  "radical": "疒",
+  "components": [
+   {
+    "char": "疒",
+    "meaning": "sickness",
+    "pinyin": "nè",
+    "role": "meaning"
+   },
+   {
+    "char": "丙",
+    "meaning": "third",
+    "pinyin": "bǐng",
+    "role": "sound"
+   }
+  ]
+ },
+ "马": {
+  "pinyin": "mǎ",
+  "meaning": "horse",
+  "type": "pictographic",
+  "hint": "Simplified form of 馬, a horse galloping to the left",
+  "radical": "马",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   }
+  ]
+ },
+ "机": {
+  "pinyin": "jī",
+  "meaning": "desk",
+  "type": "ideographic",
+  "hint": "A table 几 made of wood 木; 几 also provides the pronunciation",
+  "radical": "木",
+  "components": [
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": ""
+   },
+   {
+    "char": "几",
+    "meaning": "small table",
+    "pinyin": "jǐ",
+    "role": ""
+   }
+  ]
+ },
+ "忙": {
+  "pinyin": "máng",
+  "meaning": "busy",
+  "type": "ideographic",
+  "hint": "A heart 忄 faced with death 亡; 亡 also provides the pronunciation",
+  "radical": "忄",
+  "components": [
+   {
+    "char": "忄",
+    "meaning": "heart",
+    "pinyin": "xīn",
+    "role": ""
+   },
+   {
+    "char": "亡",
+    "meaning": "death",
+    "pinyin": "wáng",
+    "role": ""
+   }
+  ]
+ },
+ "十": {
+  "pinyin": "shí",
+  "meaning": "ten",
+  "type": "",
+  "hint": "",
+  "radical": "十",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "丨",
+    "meaning": "line",
+    "pinyin": "shù",
+    "role": ""
+   }
+  ]
+ },
+ "汽": {
+  "pinyin": "qì",
+  "meaning": "gasoline",
+  "type": "ideographic",
+  "hint": "Liquid 氵 gas 气; 气 also provides the pronunciation",
+  "radical": "氵",
+  "components": [
+   {
+    "char": "氵",
+    "meaning": "water",
+    "pinyin": "shuǐ",
+    "role": ""
+   },
+   {
+    "char": "气",
+    "meaning": "air",
+    "pinyin": "qì",
+    "role": ""
+   }
+  ]
+ },
+ "爸": {
+  "pinyin": "bà",
+  "meaning": "father",
+  "type": "pictophonetic",
+  "hint": "father",
+  "radical": "父",
+  "components": [
+   {
+    "char": "父",
+    "meaning": "father",
+    "pinyin": "fù",
+    "role": "meaning"
+   },
+   {
+    "char": "巴",
+    "meaning": "to desire",
+    "pinyin": "bā",
+    "role": "sound"
+   }
+  ]
+ },
+ "兴": {
+  "pinyin": "xìng",
+  "meaning": "to thrive",
+  "type": "",
+  "hint": "",
+  "radical": "八",
+  "components": [
+   {
+    "char": "⺍",
+    "meaning": "small",
+    "pinyin": "",
+    "role": ""
+   },
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "八",
+    "meaning": "eight",
+    "pinyin": "bā",
+    "role": ""
+   }
+  ]
+ },
+ "热": {
+  "pinyin": "rè",
+  "meaning": "heat",
+  "type": "pictophonetic",
+  "hint": "fire",
+  "radical": "灬",
+  "components": [
+   {
+    "char": "执",
+    "meaning": "to execute",
+    "pinyin": "zhí",
+    "role": "sound"
+   },
+   {
+    "char": "灬",
+    "meaning": "fire",
+    "pinyin": "huǒ",
+    "role": "meaning"
+   }
+  ]
+ },
+ "试": {
+  "pinyin": "shì",
+  "meaning": "to try",
+  "type": "pictophonetic",
+  "hint": "speech",
+  "radical": "讠",
+  "components": [
+   {
+    "char": "讠",
+    "meaning": "words",
+    "pinyin": "yán",
+    "role": "meaning"
+   },
+   {
+    "char": "式",
+    "meaning": "formula",
+    "pinyin": "shì",
+    "role": "sound"
+   }
+  ]
+ },
+ "脑": {
+  "pinyin": "nǎo",
+  "meaning": "brain",
+  "type": "pictophonetic",
+  "hint": "flesh",
+  "radical": "⺼",
+  "components": [
+   {
+    "char": "⺼",
+    "meaning": "meat",
+    "pinyin": "",
+    "role": "meaning"
+   },
+   {
+    "char": "亠",
+    "meaning": "lid",
+    "pinyin": "tóu",
+    "role": ""
+   },
+   {
+    "char": "凶",
+    "meaning": "culprit",
+    "pinyin": "xiōng",
+    "role": ""
+   }
+  ]
+ },
+ "票": {
+  "pinyin": "piào",
+  "meaning": "bank note",
+  "type": "ideographic",
+  "hint": "Flames 覀 over an altar 示, referring to a Chinese tradition of burning fake money as an offering",
+  "radical": "示",
+  "components": [
+   {
+    "char": "覀",
+    "meaning": "west",
+    "pinyin": "xī",
+    "role": ""
+   },
+   {
+    "char": "示",
+    "meaning": "altar",
+    "pinyin": "shì",
+    "role": ""
+   }
+  ]
+ },
+ "床": {
+  "pinyin": "chuáng",
+  "meaning": "bed",
+  "type": "ideographic",
+  "hint": "A house 广 made out of wood 木; 广 also provides the pronunciation",
+  "radical": "广",
+  "components": [
+   {
+    "char": "广",
+    "meaning": "broad",
+    "pinyin": "guǎng",
+    "role": ""
+   },
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": ""
+   }
+  ]
+ },
+ "差": {
+  "pinyin": "chà",
+  "meaning": "difference",
+  "type": "ideographic",
+  "hint": "Work 工 done by a sheep 羊; incompetence",
+  "radical": "工",
+  "components": [
+   {
+    "char": "羊",
+    "meaning": "sheep",
+    "pinyin": "yáng",
+    "role": ""
+   },
+   {
+    "char": "工",
+    "meaning": "labor",
+    "pinyin": "gōng",
+    "role": ""
+   }
+  ]
+ },
+ "教": {
+  "pinyin": "jiào",
+  "meaning": "school",
+  "type": "pictophonetic",
+  "hint": "script",
+  "radical": "攵",
+  "components": [
+   {
+    "char": "孝",
+    "meaning": "filial piety",
+    "pinyin": "xiào",
+    "role": "sound"
+   },
+   {
+    "char": "攵",
+    "meaning": "to rap",
+    "pinyin": "pū",
+    "role": "meaning"
+   }
+  ]
+ },
+ "读": {
+  "pinyin": "dú",
+  "meaning": "to study",
+  "type": "ideographic",
+  "hint": "To show off 卖 one's literacy 讠",
+  "radical": "讠",
+  "components": [
+   {
+    "char": "讠",
+    "meaning": "words",
+    "pinyin": "yán",
+    "role": ""
+   },
+   {
+    "char": "卖",
+    "meaning": "to sell",
+    "pinyin": "mài",
+    "role": ""
+   }
+  ]
+ },
+ "忘": {
+  "pinyin": "wàng",
+  "meaning": "to forget",
+  "type": "pictophonetic",
+  "hint": "heart",
+  "radical": "心",
+  "components": [
+   {
+    "char": "亡",
+    "meaning": "death",
+    "pinyin": "wáng",
+    "role": "sound"
+   },
+   {
+    "char": "心",
+    "meaning": "heart",
+    "pinyin": "xīn",
+    "role": "meaning"
+   }
+  ]
+ },
+ "房": {
+  "pinyin": "fáng",
+  "meaning": "building",
+  "type": "pictophonetic",
+  "hint": "door",
+  "radical": "户",
+  "components": [
+   {
+    "char": "户",
+    "meaning": "door",
+    "pinyin": "hù",
+    "role": "meaning"
+   },
+   {
+    "char": "方",
+    "meaning": "square",
+    "pinyin": "fāng",
+    "role": "sound"
+   }
+  ]
+ },
+ "冷": {
+  "pinyin": "lěng",
+  "meaning": "cold",
+  "type": "pictophonetic",
+  "hint": "ice",
+  "radical": "冫",
+  "components": [
+   {
+    "char": "冫",
+    "meaning": "ice",
+    "pinyin": "bīng",
+    "role": "meaning"
+   },
+   {
+    "char": "令",
+    "meaning": "command",
+    "pinyin": "lìng",
+    "role": "sound"
+   }
+  ]
+ },
+ "山": {
+  "pinyin": "shān",
+  "meaning": "mountain",
+  "type": "pictographic",
+  "hint": "Three mountain peaks",
+  "radical": "山",
+  "components": [
+   {
+    "char": "凵",
+    "meaning": "container",
+    "pinyin": "qiǎn",
+    "role": ""
+   },
+   {
+    "char": "丨",
+    "meaning": "line",
+    "pinyin": "shù",
+    "role": ""
+   }
+  ]
+ },
+ "答": {
+  "pinyin": "dá",
+  "meaning": "answer",
+  "type": "",
+  "hint": "",
+  "radical": "⺮",
+  "components": [
+   {
+    "char": "⺮",
+    "meaning": "bamboo",
+    "pinyin": "zhú",
+    "role": ""
+   },
+   {
+    "char": "合",
+    "meaning": "to combine",
+    "pinyin": "hé",
+    "role": ""
+   }
+  ]
+ },
+ "哥": {
+  "pinyin": "gē",
+  "meaning": "elder brother",
+  "type": "ideographic",
+  "hint": "One person talking 可 over another 可",
+  "radical": "口",
+  "components": [
+   {
+    "char": "可",
+    "meaning": "may",
+    "pinyin": "kě",
+    "role": ""
+   },
+   {
+    "char": "可",
+    "meaning": "may",
+    "pinyin": "kě",
+    "role": ""
+   }
+  ]
+ },
+ "风": {
+  "pinyin": "fēng",
+  "meaning": "wind",
+  "type": "",
+  "hint": "",
+  "radical": "风",
+  "components": [
+   {
+    "char": "几",
+    "meaning": "small table",
+    "pinyin": "jǐ",
+    "role": ""
+   },
+   {
+    "char": "乂",
+    "meaning": "to govern",
+    "pinyin": "yì",
+    "role": ""
+   }
+  ]
+ },
+ "累": {
+  "pinyin": "lèi",
+  "meaning": "tired",
+  "type": "ideographic",
+  "hint": "Simplified form of 纍; growing silk 糸 in the fields 畾; 畾 also provides the pronunciation",
+  "radical": "糸",
+  "components": [
+   {
+    "char": "田",
+    "meaning": "field",
+    "pinyin": "tián",
+    "role": ""
+   },
+   {
+    "char": "糸",
+    "meaning": "silk",
+    "pinyin": "mì",
+    "role": ""
+   }
+  ]
+ },
+ "肉": {
+  "pinyin": "ròu",
+  "meaning": "meat",
+  "type": "pictographic",
+  "hint": "Meat on the ribs of an animal",
+  "radical": "肉",
+  "components": [
+   {
+    "char": "冂",
+    "meaning": "border",
+    "pinyin": "jiōng",
+    "role": ""
+   },
+   {
+    "char": "仌",
+    "meaning": "frozen",
+    "pinyin": "bīng",
+    "role": ""
+   }
+  ]
+ },
+ "休": {
+  "pinyin": "xiū",
+  "meaning": "to rest",
+  "type": "ideographic",
+  "hint": "A person 亻 leaning against a tree 木",
+  "radical": "亻",
+  "components": [
+   {
+    "char": "亻",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   },
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": ""
+   }
+  ]
+ },
+ "息": {
+  "pinyin": "xī",
+  "meaning": "to end",
+  "type": "ideographic",
+  "hint": "To breathe (life, 心) through one's nose 自; 心 also provides the pronunciation",
+  "radical": "心",
+  "components": [
+   {
+    "char": "自",
+    "meaning": "self",
+    "pinyin": "zì",
+    "role": ""
+   },
+   {
+    "char": "心",
+    "meaning": "heart",
+    "pinyin": "xīn",
+    "role": ""
+   }
+  ]
+ },
+ "班": {
+  "pinyin": "bān",
+  "meaning": "class",
+  "type": "ideographic",
+  "hint": "Cutting 刂 a piece of jade 王 in two, symbolizing two classes",
+  "radical": "王",
+  "components": [
+   {
+    "char": "王",
+    "meaning": "king",
+    "pinyin": "wáng",
+    "role": ""
+   },
+   {
+    "char": "刂",
+    "meaning": "knife",
+    "pinyin": "dāo",
+    "role": ""
+   },
+   {
+    "char": "王",
+    "meaning": "king",
+    "pinyin": "wáng",
+    "role": ""
+   }
+  ]
+ },
+ "坏": {
+  "pinyin": "huài",
+  "meaning": "bad",
+  "type": "pictophonetic",
+  "hint": "earth",
+  "radical": "土",
+  "components": [
+   {
+    "char": "土",
+    "meaning": "soil",
+    "pinyin": "tǔ",
+    "role": "meaning"
+   },
+   {
+    "char": "不",
+    "meaning": "no",
+    "pinyin": "bù",
+    "role": "sound"
+   }
+  ]
+ },
+ "边": {
+  "pinyin": "biān",
+  "meaning": "border",
+  "type": "pictophonetic",
+  "hint": "walk",
+  "radical": "辶",
+  "components": [
+   {
+    "char": "辶",
+    "meaning": "to walk",
+    "pinyin": "chuò",
+    "role": "meaning"
+   },
+   {
+    "char": "力",
+    "meaning": "strength",
+    "pinyin": "lì",
+    "role": ""
+   }
+  ]
+ },
+ "洗": {
+  "pinyin": "xǐ",
+  "meaning": "to bathe",
+  "type": "pictophonetic",
+  "hint": "water",
+  "radical": "氵",
+  "components": [
+   {
+    "char": "氵",
+    "meaning": "water",
+    "pinyin": "shuǐ",
+    "role": "meaning"
+   },
+   {
+    "char": "先",
+    "meaning": "first",
+    "pinyin": "xiān",
+    "role": "sound"
+   }
+  ]
+ },
+ "毛": {
+  "pinyin": "máo",
+  "meaning": "hair",
+  "type": "",
+  "hint": "",
+  "radical": "毛",
+  "components": [
+   {
+    "char": "乇",
+    "meaning": "to depend on",
+    "pinyin": "tuō",
+    "role": ""
+   },
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   }
+  ]
+ },
+ "八": {
+  "pinyin": "bā",
+  "meaning": "eight",
+  "type": "ideographic",
+  "hint": "Two bent lines meaning \"to divide\"",
+  "radical": "八",
+  "components": []
+ },
+ "左": {
+  "pinyin": "zuǒ",
+  "meaning": "left",
+  "type": "pictographic",
+  "hint": "A left hand; compare 又",
+  "radical": "工",
+  "components": [
+   {
+    "char": "工",
+    "meaning": "labor",
+    "pinyin": "gōng",
+    "role": ""
+   }
+  ]
+ },
+ "饭": {
+  "pinyin": "fàn",
+  "meaning": "meal",
+  "type": "pictophonetic",
+  "hint": "food",
+  "radical": "饣",
+  "components": [
+   {
+    "char": "饣",
+    "meaning": "food",
+    "pinyin": "shí",
+    "role": "meaning"
+   },
+   {
+    "char": "反",
+    "meaning": "reverse",
+    "pinyin": "fǎn",
+    "role": "sound"
+   }
+  ]
+ },
+ "七": {
+  "pinyin": "qī",
+  "meaning": "seven",
+  "type": "",
+  "hint": "",
+  "radical": "一",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "乚",
+    "meaning": "hook",
+    "pinyin": "gōu",
+    "role": ""
+   }
+  ]
+ },
+ "菜": {
+  "pinyin": "cài",
+  "meaning": "vegetables",
+  "type": "pictophonetic",
+  "hint": "plant",
+  "radical": "艹",
+  "components": [
+   {
+    "char": "艹",
+    "meaning": "grass",
+    "pinyin": "cǎo",
+    "role": "meaning"
+   },
+   {
+    "char": "采",
+    "meaning": "to collect",
+    "pinyin": "cǎi",
+    "role": "sound"
+   }
+  ]
+ },
+ "衣": {
+  "pinyin": "yī",
+  "meaning": "cloth",
+  "type": "pictographic",
+  "hint": "A woman's dress",
+  "radical": "衣",
+  "components": [
+   {
+    "char": "亠",
+    "meaning": "lid",
+    "pinyin": "tóu",
+    "role": ""
+   }
+  ]
+ },
+ "服": {
+  "pinyin": "fú",
+  "meaning": "clothes",
+  "type": "ideographic",
+  "hint": "A person 卩 putting on 又 a coat 月",
+  "radical": "月",
+  "components": [
+   {
+    "char": "月",
+    "meaning": "moon",
+    "pinyin": "yuè",
+    "role": ""
+   },
+   {
+    "char": "卩",
+    "meaning": "seal",
+    "pinyin": "jié",
+    "role": ""
+   },
+   {
+    "char": "又",
+    "meaning": "and",
+    "pinyin": "yòu",
+    "role": ""
+   }
+  ]
+ },
+ "饿": {
+  "pinyin": "è",
+  "meaning": "hungry",
+  "type": "ideographic",
+  "hint": "To want 我 food 饣; 我 also provides the pronunciation",
+  "radical": "饣",
+  "components": [
+   {
+    "char": "饣",
+    "meaning": "food",
+    "pinyin": "shí",
+    "role": ""
+   },
+   {
+    "char": "我",
+    "meaning": "I",
+    "pinyin": "wǒ",
+    "role": ""
+   }
+  ]
+ },
+ "树": {
+  "pinyin": "shù",
+  "meaning": "tree",
+  "type": "pictophonetic",
+  "hint": "tree",
+  "radical": "木",
+  "components": [
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": "meaning"
+   },
+   {
+    "char": "对",
+    "meaning": "correct",
+    "pinyin": "duì",
+    "role": "sound"
+   }
+  ]
+ },
+ "右": {
+  "pinyin": "yòu",
+  "meaning": "right",
+  "type": "",
+  "hint": "",
+  "radical": "口",
+  "components": [
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": ""
+   }
+  ]
+ },
+ "姐": {
+  "pinyin": "jiě",
+  "meaning": "elder sister",
+  "type": "pictophonetic",
+  "hint": "woman",
+  "radical": "女",
+  "components": [
+   {
+    "char": "女",
+    "meaning": "woman",
+    "pinyin": "nǚ",
+    "role": "meaning"
+   },
+   {
+    "char": "且",
+    "meaning": "moreover",
+    "pinyin": "qiě",
+    "role": "sound"
+   }
+  ]
+ },
+ "课": {
+  "pinyin": "kè",
+  "meaning": "subject",
+  "type": "pictophonetic",
+  "hint": "speech",
+  "radical": "讠",
+  "components": [
+   {
+    "char": "讠",
+    "meaning": "words",
+    "pinyin": "yán",
+    "role": "meaning"
+   },
+   {
+    "char": "果",
+    "meaning": "fruit",
+    "pinyin": "guǒ",
+    "role": "sound"
+   }
+  ]
+ },
+ "南": {
+  "pinyin": "nán",
+  "meaning": "south",
+  "type": "pictographic",
+  "hint": "A musical bell",
+  "radical": "十",
+  "components": [
+   {
+    "char": "十",
+    "meaning": "ten",
+    "pinyin": "shí",
+    "role": ""
+   },
+   {
+    "char": "冂",
+    "meaning": "border",
+    "pinyin": "jiōng",
+    "role": ""
+   },
+   {
+    "char": "丷",
+    "meaning": "two drops",
+    "pinyin": "ha",
+    "role": ""
+   },
+   {
+    "char": "干",
+    "meaning": "arid",
+    "pinyin": "gàn",
+    "role": ""
+   }
+  ]
+ },
+ "考": {
+  "pinyin": "kǎo",
+  "meaning": "to test",
+  "type": "pictophonetic",
+  "hint": "old",
+  "radical": "耂",
+  "components": [
+   {
+    "char": "耂",
+    "meaning": "old",
+    "pinyin": "lǎo",
+    "role": "meaning"
+   },
+   {
+    "char": "丂",
+    "meaning": "breath",
+    "pinyin": "kǎo",
+    "role": "sound"
+   }
+  ]
+ },
+ "慢": {
+  "pinyin": "màn",
+  "meaning": "slowly",
+  "type": "pictophonetic",
+  "hint": "heart",
+  "radical": "忄",
+  "components": [
+   {
+    "char": "忄",
+    "meaning": "heart",
+    "pinyin": "xīn",
+    "role": "meaning"
+   },
+   {
+    "char": "曼",
+    "meaning": "long",
+    "pinyin": "màn",
+    "role": "sound"
+   }
+  ]
+ },
+ "旁": {
+  "pinyin": "páng",
+  "meaning": "side",
+  "type": "pictophonetic",
+  "hint": "stand",
+  "radical": "方",
+  "components": [
+   {
+    "char": "立",
+    "meaning": "to stand",
+    "pinyin": "lì",
+    "role": "meaning"
+   },
+   {
+    "char": "方",
+    "meaning": "square",
+    "pinyin": "fāng",
+    "role": "sound"
+   }
+  ]
+ },
+ "同": {
+  "pinyin": "tóng",
+  "meaning": "same",
+  "type": "ideographic",
+  "hint": "Sharing a common 凡 tongue 口",
+  "radical": "口",
+  "components": [
+   {
+    "char": "凡",
+    "meaning": "any",
+    "pinyin": "fán",
+    "role": ""
+   },
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": ""
+   }
+  ]
+ },
+ "北": {
+  "pinyin": "běi",
+  "meaning": "north",
+  "type": "pictographic",
+  "hint": "Two people 匕 sitting back-to-back; phonetic loan for \"north\"",
+  "radical": "匕",
+  "components": [
+   {
+    "char": "匕",
+    "meaning": "spoon",
+    "pinyin": "bǐ",
+    "role": ""
+   }
+  ]
+ },
+ "面": {
+  "pinyin": "miàn",
+  "meaning": "face",
+  "type": "pictographic",
+  "hint": "A person's face",
+  "radical": "面",
+  "components": []
+ },
+ "茶": {
+  "pinyin": "chá",
+  "meaning": "tea",
+  "type": "pictophonetic",
+  "hint": "plant",
+  "radical": "艹",
+  "components": [
+   {
+    "char": "艹",
+    "meaning": "grass",
+    "pinyin": "cǎo",
+    "role": "meaning"
+   },
+   {
+    "char": "人",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   },
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": ""
+   }
+  ]
+ },
+ "雨": {
+  "pinyin": "yǔ",
+  "meaning": "rain",
+  "type": "pictographic",
+  "hint": "Rain drops falling from a cloud 帀",
+  "radical": "雨",
+  "components": [
+   {
+    "char": "帀",
+    "meaning": "to rotate",
+    "pinyin": "zā",
+    "role": ""
+   }
+  ]
+ },
+ "星": {
+  "pinyin": "xīng",
+  "meaning": "star",
+  "type": "pictophonetic",
+  "hint": "sun",
+  "radical": "日",
+  "components": [
+   {
+    "char": "日",
+    "meaning": "sun",
+    "pinyin": "rì",
+    "role": "meaning"
+   },
+   {
+    "char": "生",
+    "meaning": "life",
+    "pinyin": "shēng",
+    "role": "sound"
+   }
+  ]
+ },
+ "期": {
+  "pinyin": "qī",
+  "meaning": "a period of time",
+  "type": "pictophonetic",
+  "hint": "moon",
+  "radical": "月",
+  "components": [
+   {
+    "char": "其",
+    "meaning": "his",
+    "pinyin": "qí",
+    "role": "sound"
+   },
+   {
+    "char": "月",
+    "meaning": "moon",
+    "pinyin": "yuè",
+    "role": "meaning"
+   }
+  ]
+ },
+ "九": {
+  "pinyin": "jiǔ",
+  "meaning": "nine",
+  "type": "pictographic",
+  "hint": "An elbow",
+  "radical": "乙",
+  "components": [
+   {
+    "char": "丿",
+    "meaning": "slash",
+    "pinyin": "piě",
+    "role": ""
+   },
+   {
+    "char": "乙",
+    "meaning": "second",
+    "pinyin": "yǐ",
+    "role": ""
+   }
+  ]
+ },
+ "妹": {
+  "pinyin": "mèi",
+  "meaning": "younger sister",
+  "type": "pictophonetic",
+  "hint": "woman",
+  "radical": "女",
+  "components": [
+   {
+    "char": "女",
+    "meaning": "woman",
+    "pinyin": "nǚ",
+    "role": "meaning"
+   },
+   {
+    "char": "未",
+    "meaning": "not yet",
+    "pinyin": "wèi",
+    "role": "sound"
+   }
+  ]
+ },
+ "贵": {
+  "pinyin": "guì",
+  "meaning": "expensive",
+  "type": "pictophonetic",
+  "hint": "money",
+  "radical": "贝",
+  "components": [
+   {
+    "char": "中",
+    "meaning": "central",
+    "pinyin": "zhōng",
+    "role": ""
+   },
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": ""
+   },
+   {
+    "char": "贝",
+    "meaning": "sea shell",
+    "pinyin": "bèi",
+    "role": "meaning"
+   }
+  ]
+ },
+ "场": {
+  "pinyin": "chǎng",
+  "meaning": "field",
+  "type": "pictophonetic",
+  "hint": "earth",
+  "radical": "土",
+  "components": [
+   {
+    "char": "土",
+    "meaning": "soil",
+    "pinyin": "tǔ",
+    "role": "meaning"
+   },
+   {
+    "char": "勿",
+    "meaning": "must not",
+    "pinyin": "wù",
+    "role": ""
+   }
+  ]
+ },
+ "页": {
+  "pinyin": "yè",
+  "meaning": "page",
+  "type": "pictographic",
+  "hint": "A person's head",
+  "radical": "页",
+  "components": [
+   {
+    "char": "贝",
+    "meaning": "sea shell",
+    "pinyin": "bèi",
+    "role": ""
+   }
+  ]
+ },
+ "弟": {
+  "pinyin": "dì",
+  "meaning": "young brother",
+  "type": "",
+  "hint": "",
+  "radical": "弓",
+  "components": [
+   {
+    "char": "丷",
+    "meaning": "two drops",
+    "pinyin": "ha",
+    "role": ""
+   },
+   {
+    "char": "弓",
+    "meaning": "bow",
+    "pinyin": "gōng",
+    "role": ""
+   }
+  ]
+ },
+ "净": {
+  "pinyin": "jìng",
+  "meaning": "clean",
+  "type": "pictophonetic",
+  "hint": "water",
+  "radical": "冫",
+  "components": [
+   {
+    "char": "冫",
+    "meaning": "ice",
+    "pinyin": "bīng",
+    "role": "meaning"
+   },
+   {
+    "char": "争",
+    "meaning": "to dispute",
+    "pinyin": "zhēng",
+    "role": "sound"
+   }
+  ]
+ },
+ "百": {
+  "pinyin": "bǎi",
+  "meaning": "one hundred",
+  "type": "pictophonetic",
+  "hint": "one",
+  "radical": "白",
+  "components": [
+   {
+    "char": "一",
+    "meaning": "one",
+    "pinyin": "yī",
+    "role": "meaning"
+   },
+   {
+    "char": "白",
+    "meaning": "white",
+    "pinyin": "bái",
+    "role": "sound"
+   }
+  ]
+ },
+ "网": {
+  "pinyin": "wǎng",
+  "meaning": "net",
+  "type": "pictographic",
+  "hint": "A net for catching fish",
+  "radical": "网",
+  "components": [
+   {
+    "char": "冂",
+    "meaning": "border",
+    "pinyin": "jiōng",
+    "role": ""
+   },
+   {
+    "char": "乂",
+    "meaning": "to govern",
+    "pinyin": "yì",
+    "role": ""
+   },
+   {
+    "char": "乂",
+    "meaning": "to govern",
+    "pinyin": "yì",
+    "role": ""
+   }
+  ]
+ },
+ "奶": {
+  "pinyin": "nǎi",
+  "meaning": "milk",
+  "type": "pictophonetic",
+  "hint": "woman",
+  "radical": "女",
+  "components": [
+   {
+    "char": "女",
+    "meaning": "woman",
+    "pinyin": "nǚ",
+    "role": "meaning"
+   },
+   {
+    "char": "乃",
+    "meaning": "then",
+    "pinyin": "nǎi",
+    "role": "sound"
+   }
+  ]
+ },
+ "火": {
+  "pinyin": "huǒ",
+  "meaning": "fire",
+  "type": "pictographic",
+  "hint": "Flames",
+  "radical": "火",
+  "components": [
+   {
+    "char": "丷",
+    "meaning": "two drops",
+    "pinyin": "ha",
+    "role": ""
+   },
+   {
+    "char": "人",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   }
+  ]
+ },
+ "牛": {
+  "pinyin": "niú",
+  "meaning": "ox",
+  "type": "pictographic",
+  "hint": "An ox's horned head",
+  "radical": "牛",
+  "components": []
+ },
+ "爷": {
+  "pinyin": "yé",
+  "meaning": "grandfather",
+  "type": "pictophonetic",
+  "hint": "father",
+  "radical": "父",
+  "components": [
+   {
+    "char": "父",
+    "meaning": "father",
+    "pinyin": "fù",
+    "role": "meaning"
+   },
+   {
+    "char": "卩",
+    "meaning": "seal",
+    "pinyin": "jié",
+    "role": ""
+   }
+  ]
+ },
+ "果": {
+  "pinyin": "guǒ",
+  "meaning": "fruit",
+  "type": "ideographic",
+  "hint": "Fruit 田 growing on a tree 木",
+  "radical": "木",
+  "components": [
+   {
+    "char": "田",
+    "meaning": "field",
+    "pinyin": "tián",
+    "role": ""
+   },
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": ""
+   }
+  ]
+ },
+ "商": {
+  "pinyin": "shāng",
+  "meaning": "commerce",
+  "type": "pictophonetic",
+  "hint": "bright",
+  "radical": "口",
+  "components": [
+   {
+    "char": "亠",
+    "meaning": "lid",
+    "pinyin": "tóu",
+    "role": ""
+   },
+   {
+    "char": "丷",
+    "meaning": "two drops",
+    "pinyin": "ha",
+    "role": ""
+   },
+   {
+    "char": "冏",
+    "meaning": "bright",
+    "pinyin": "jiǒng",
+    "role": "meaning"
+   }
+  ]
+ },
+ "店": {
+  "pinyin": "diàn",
+  "meaning": "shop",
+  "type": "pictophonetic",
+  "hint": "building",
+  "radical": "广",
+  "components": [
+   {
+    "char": "广",
+    "meaning": "broad",
+    "pinyin": "guǎng",
+    "role": "meaning"
+   },
+   {
+    "char": "占",
+    "meaning": "to divine",
+    "pinyin": "zhàn",
+    "role": "sound"
+   }
+  ]
+ },
+ "鸡": {
+  "pinyin": "jī",
+  "meaning": "chicken",
+  "type": "ideographic",
+  "hint": "Another 又 kind of bird 鸟",
+  "radical": "鸟",
+  "components": [
+   {
+    "char": "又",
+    "meaning": "and",
+    "pinyin": "yòu",
+    "role": ""
+   },
+   {
+    "char": "鸟",
+    "meaning": "bird",
+    "pinyin": "niǎo",
+    "role": ""
+   }
+  ]
+ },
+ "蛋": {
+  "pinyin": "dàn",
+  "meaning": "egg",
+  "type": "pictophonetic",
+  "hint": "insect",
+  "radical": "虫",
+  "components": [
+   {
+    "char": "疋",
+    "meaning": "roll",
+    "pinyin": "pǐ",
+    "role": ""
+   },
+   {
+    "char": "虫",
+    "meaning": "insect",
+    "pinyin": "chóng",
+    "role": "meaning"
+   }
+  ]
+ },
+ "图": {
+  "pinyin": "tú",
+  "meaning": "diagram",
+  "type": "ideographic",
+  "hint": "Simplified form of 圖; a map of a district's 啚 borders 囗",
+  "radical": "囗",
+  "components": [
+   {
+    "char": "囗",
+    "meaning": "enclosure",
+    "pinyin": "wéi",
+    "role": ""
+   },
+   {
+    "char": "冬",
+    "meaning": "winter",
+    "pinyin": "dōng",
+    "role": ""
+   }
+  ]
+ },
+ "零": {
+  "pinyin": "líng",
+  "meaning": "zero",
+  "type": "pictophonetic",
+  "hint": "raindrop",
+  "radical": "雨",
+  "components": [
+   {
+    "char": "雨",
+    "meaning": "rain",
+    "pinyin": "yǔ",
+    "role": "meaning"
+   },
+   {
+    "char": "令",
+    "meaning": "command",
+    "pinyin": "lìng",
+    "role": "sound"
+   }
+  ]
+ },
+ "桌": {
+  "pinyin": "zhuō",
+  "meaning": "table",
+  "type": "",
+  "hint": "",
+  "radical": "木",
+  "components": [
+   {
+    "char": "卓",
+    "meaning": "profound",
+    "pinyin": "zhuō",
+    "role": ""
+   },
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": ""
+   }
+  ]
+ },
+ "馆": {
+  "pinyin": "guǎn",
+  "meaning": "public building",
+  "type": "ideographic",
+  "hint": "A public 官 building where food 饣 is served; 官 also provides the pronunciation",
+  "radical": "饣",
+  "components": [
+   {
+    "char": "饣",
+    "meaning": "food",
+    "pinyin": "shí",
+    "role": ""
+   },
+   {
+    "char": "官",
+    "meaning": "official",
+    "pinyin": "guān",
+    "role": ""
+   }
+  ]
+ },
+ "玩": {
+  "pinyin": "wán",
+  "meaning": "to play with",
+  "type": "pictophonetic",
+  "hint": "jade",
+  "radical": "王",
+  "components": [
+   {
+    "char": "王",
+    "meaning": "king",
+    "pinyin": "wáng",
+    "role": "meaning"
+   },
+   {
+    "char": "元",
+    "meaning": "first",
+    "pinyin": "yuán",
+    "role": "sound"
+   }
+  ]
+ },
+ "京": {
+  "pinyin": "jīng",
+  "meaning": "capital city",
+  "type": "pictographic",
+  "hint": "A capital building on a hill",
+  "radical": "亠",
+  "components": [
+   {
+    "char": "亠",
+    "meaning": "lid",
+    "pinyin": "tóu",
+    "role": ""
+   },
+   {
+    "char": "口",
+    "meaning": "mouth",
+    "pinyin": "kǒu",
+    "role": ""
+   },
+   {
+    "char": "小",
+    "meaning": "small",
+    "pinyin": "xiǎo",
+    "role": ""
+   }
+  ]
+ },
+ "假": {
+  "pinyin": "jiǎ",
+  "meaning": "fake",
+  "type": "ideographic",
+  "hint": "A false 叚 person 亻; 叚 also provides the pronunciation",
+  "radical": "亻",
+  "components": [
+   {
+    "char": "亻",
+    "meaning": "person",
+    "pinyin": "rén",
+    "role": ""
+   },
+   {
+    "char": "叚",
+    "meaning": "borrow",
+    "pinyin": "jiǎ",
+    "role": ""
+   }
+  ]
+ },
+ "文": {
+  "pinyin": "wén",
+  "meaning": "culture",
+  "type": "pictographic",
+  "hint": "A tattooed chest, representing writing",
+  "radical": "文",
+  "components": [
+   {
+    "char": "亠",
+    "meaning": "lid",
+    "pinyin": "tóu",
+    "role": ""
+   },
+   {
+    "char": "乂",
+    "meaning": "to govern",
+    "pinyin": "yì",
+    "role": ""
+   }
+  ]
+ },
+ "渴": {
+  "pinyin": "kě",
+  "meaning": "thirsty",
+  "type": "pictophonetic",
+  "hint": "water",
+  "radical": "氵",
+  "components": [
+   {
+    "char": "氵",
+    "meaning": "water",
+    "pinyin": "shuǐ",
+    "role": "meaning"
+   },
+   {
+    "char": "曷",
+    "meaning": "what",
+    "pinyin": "hé",
+    "role": "sound"
+   }
+  ]
+ },
+ "米": {
+  "pinyin": "mǐ",
+  "meaning": "rice",
+  "type": "pictographic",
+  "hint": "Grains of rice",
+  "radical": "米",
+  "components": [
+   {
+    "char": "丷",
+    "meaning": "two drops",
+    "pinyin": "ha",
+    "role": ""
+   },
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": ""
+   }
+  ]
+ },
+ "语": {
+  "pinyin": "yǔ",
+  "meaning": "words",
+  "type": "pictophonetic",
+  "hint": "words",
+  "radical": "讠",
+  "components": [
+   {
+    "char": "讠",
+    "meaning": "words",
+    "pinyin": "yán",
+    "role": "meaning"
+   },
+   {
+    "char": "吾",
+    "meaning": "I",
+    "pinyin": "wú",
+    "role": "sound"
+   }
+  ]
+ },
+ "汉": {
+  "pinyin": "hàn",
+  "meaning": "Chinese people",
+  "type": "ideographic",
+  "hint": "Simplified form of 漢; the Han 𦰩 river 氵",
+  "radical": "氵",
+  "components": [
+   {
+    "char": "氵",
+    "meaning": "water",
+    "pinyin": "shuǐ",
+    "role": ""
+   },
+   {
+    "char": "又",
+    "meaning": "and",
+    "pinyin": "yòu",
+    "role": ""
+   }
+  ]
+ },
+ "条": {
+  "pinyin": "tiáo",
+  "meaning": "clause",
+  "type": "",
+  "hint": "",
+  "radical": "木",
+  "components": [
+   {
+    "char": "夂",
+    "meaning": "to go",
+    "pinyin": "zhǐ",
+    "role": ""
+   },
+   {
+    "char": "木",
+    "meaning": "tree",
+    "pinyin": "mù",
+    "role": ""
+   }
+  ]
+ }
+}
