@@ -2,15 +2,26 @@
 
 My log for learning Mandarin Chinese (Simplified characters + Pinyin), starting from scratch.
 
-## How this repo works
+## Repo structure
 
-Each lesson is a folder with a `README.md`: explanation, vocabulary, and exercises at the end.
-For each lesson:
+| Folder | What goes there |
+|--------|-----------------|
+| [`lessons/`](lessons/) | Numbered lessons: explanation, dialogue, exercises, my `answers.md` |
+| [`grammar/`](grammar/) | One file per grammar point (rule, examples, mistakes) |
+| [`vocabulary/`](vocabulary/) | Words grouped by topic |
+| [`characters/`](characters/) | Hanzi I can write, with radicals and memory hooks |
+| [`pronunciation/`](pronunciation/) | Pinyin, tones, tone-change rules |
+| [`media/`](media/) | Audio, my recordings, images, videos/series/songs log |
+| [`resources/`](resources/) | Apps, books, websites |
+| [`progress/`](progress/) | Roadmap checklist, study log, stats |
 
-1. Read the lesson and **say every example out loud**. Tones only stick if you say them.
-2. Do the exercises and write your answers in `answers.md` inside the lesson folder.
-3. Add new words to [`vocabulary.md`](vocabulary.md).
-4. Tick the lesson off in [`progress.md`](progress.md) and commit.
+## Routine for each session
+
+1. Study the lesson and **say every example out loud**.
+2. Write exercise answers in `lessons/NN-*/answers.md`.
+3. Add new words to `vocabulary/`, grammar points to `grammar/`, characters to `characters/`.
+4. Add an entry to [`progress/log.md`](progress/log.md) and tick [`progress/roadmap.md`](progress/roadmap.md).
+5. Commit and push.
 
 About 20–30 minutes a day works better than one long session a week.
 
