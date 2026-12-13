@@ -13,7 +13,15 @@ Each word creates 2 cards:
 - **Recognition**: 汉字 → pinyin + meaning (reading)
 - **Production**: meaning → 汉字 (say it out loud and write it on paper before flipping)
 
-## FSRS setup (do once)
+## Automatic import + FSRS (recommended)
+With Anki **closed**:
+```sh
+/usr/bin/python -I anki/setup_collection.py ~/.local/share/Anki2/"User 1"/collection.anki2
+```
+This imports or updates the deck, creates the preset **中文 FSRS** with the settings below, and turns FSRS on.
+`-I` is needed so the repo's `anki/` folder doesn't hide Anki's own Python library.
+
+## FSRS setup by hand (same settings)
 
 FSRS is Anki's modern scheduler. It predicts when you're about to forget each card,
 which means fewer reviews for the same retention.
