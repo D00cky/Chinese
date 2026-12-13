@@ -4,7 +4,7 @@ The user is learning Mandarin (Simplified + Pinyin) from zero. Their native lang
 
 Every session MUST be recorded:
 - New lesson → `lessons/NN-topic/README.md` (explanation, vocab, grammar, dialogue, exercises). Add it to the roadmap in the root README and `progress/roadmap.md`.
-- New words → the topic file in `vocabulary/` (and its index count).
+- New words → the topic file in `vocabulary/` (and its index count), then rebuild the deck with `.venv/bin/python anki/build_deck.py` (venv: `python3 -m venv .venv && .venv/bin/pip install genanki`). Never change DECK_ID/MODEL_ID or the guid scheme in that script.
 - New grammar point → its own file in `grammar/`, listed in `grammar/README.md`.
 - New characters → `characters/README.md`.
 - Pronunciation notes → `pronunciation/`.

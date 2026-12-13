@@ -13,6 +13,7 @@ My log for learning Mandarin Chinese (Simplified characters + Pinyin), starting 
 | [`pronunciation/`](pronunciation/) | Pinyin, tones, tone-change rules |
 | [`media/`](media/) | Audio, my recordings, images, videos/series/songs log |
 | [`resources/`](resources/) | Apps, books, websites |
+| [`anki/`](anki/) | Flashcard deck built from `vocabulary/`, FSRS setup |
 | [`progress/`](progress/) | Roadmap checklist, study log, stats |
 
 ## Routine for each session
@@ -20,8 +21,10 @@ My log for learning Mandarin Chinese (Simplified characters + Pinyin), starting 
 1. Study the lesson and **say every example out loud**.
 2. Write exercise answers in `lessons/NN-*/answers.md`.
 3. Add new words to `vocabulary/`, grammar points to `grammar/`, characters to `characters/`.
-4. Add an entry to [`progress/log.md`](progress/log.md) and tick [`progress/roadmap.md`](progress/roadmap.md).
-5. Commit and push.
+   Then rebuild and import the Anki deck (`.venv/bin/python anki/build_deck.py`).
+4. Do your Anki reviews **every day**.
+5. Add an entry to [`progress/log.md`](progress/log.md) and tick [`progress/roadmap.md`](progress/roadmap.md).
+6. Commit and push.
 
 About 20–30 minutes a day works better than one long session a week.
 
@@ -44,6 +47,6 @@ About 20–30 minutes a day works better than one long session a week.
 ## Useful tools
 
 - **Pleco** (phone app): the best Chinese dictionary
-- **Anki**: spaced-repetition flashcards for vocabulary
+- **Anki** (with FSRS): spaced-repetition flashcards, see [`anki/`](anki/)
 - **Pinyin typing**: add a Chinese (Pinyin) input method (e.g. `fcitx5-chinese-addons` on Linux)
 - **HSK Standard Course 1**: the standard beginner textbook
