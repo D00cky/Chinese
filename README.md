@@ -50,3 +50,9 @@ About 20–30 minutes a day works better than one long session a week.
 - **Anki** (with FSRS): spaced-repetition flashcards, see [`anki/`](anki/)
 - **Pinyin typing**: add a Chinese (Pinyin) input method (e.g. `fcitx5-chinese-addons` on Linux)
 - **HSK Standard Course 1**: the standard beginner textbook
+
+## Credits & licenses
+
+- HSK word lists: [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) (MIT)
+- Character breakdowns in `anki/data/components.json`: derived from [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) `dictionary.txt` (LGPL-3.0)
+- Word audio in `media/audio/words/`: generated with Microsoft Edge neural TTS via [edge-tts](https://github.com/rany2/edge-tts)
